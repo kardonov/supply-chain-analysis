@@ -1,0 +1,1001 @@
+Product type,SKU,Price,Availability,Number of products sold,Revenue generated,Customer demographics,Stock levels,Lead times,Order quantities,Shipping times,Shipping carriers,Shipping costs,Supplier name,Location,Lead time,Production volumes,Manufacturing lead time,Manufacturing costs,Inspection results,Defect rates,Transportation modes,Routes,Costs
+Clothing,SKU000000,380.79,466,349,132895.71,Senior,330,11,88,5,Local Courier,22.43,Supplier_D,Germany,22,309,2,394.25,Fail,43,Sea,Route_B,599.77
+Food,SKU000001,10.77,856,444,4781.88,Youth,474,27,170,12,Local Courier,22.42,Supplier_D,Germany,12,567,52,166.04,Fail,2,Air,Route_C,350.64
+Clothing,SKU000002,683.5,776,329,224871.5,Adult,564,2,84,12,UPS,11.18,Supplier_D,India,29,776,47,475.47,Pass,13,Air,Route_D,776.68
+Automotive,SKU000003,190.41,702,388,73879.08,Adult,729,12,162,10,FedEx,34.61,Supplier_D,India,25,702,40,269.63,Pass,15,Air,Route_B,472.79
+Electronics,SKU000004,544.3,156,280,152404.0,Senior,812,1,89,7,DHL,38.89,Supplier_D,USA,12,648,24,154.85,Pass,10,Road,Route_A,361.12
+Electronics,SKU000005,714.23,27,419,299262.37,Senior,200,8,12,2,DHL,78.27,Supplier_D,Brazil,3,684,40,55.54,Fail,26,Road,Route_A,247.77
+Furniture,SKU000006,389.1,392,431,167702.1,Senior,14,26,42,12,DHL,72.76,Supplier_C,USA,20,96,4,385.18,Fail,36,Road,Route_C,630.71
+Furniture,SKU000007,416.28,85,171,71183.88,Adult,681,13,62,9,DHL,24.29,Supplier_B,India,28,620,44,472.57,Fail,29,Sea,Route_C,680.53
+Furniture,SKU000008,331.1,957,348,115222.8,Youth,627,13,3,7,FedEx,38.85,Supplier_D,Germany,9,318,37,455.28,Pass,41,Rail,Route_D,583.05
+Electronics,SKU000009,943.48,441,374,352861.52,Adult,806,2,131,1,DHL,25.78,Supplier_A,USA,27,113,2,287.89,Fail,27,Sea,Route_C,440.78
+Clothing,SKU000010,285.86,671,225,64318.5,Adult,415,23,68,7,UPS,65.26,Supplier_D,Germany,17,767,38,346.74,Fail,4,Rail,Route_B,575.97
+Furniture,SKU000011,637.19,325,395,251690.05,Youth,770,20,187,4,UPS,82.56,Supplier_B,Germany,19,148,32,403.21,Pass,40,Air,Route_D,539.48
+Clothing,SKU000012,392.87,150,338,132790.06,Senior,989,10,99,7,Local Courier,84.58,Supplier_D,China,16,572,49,344.33,Fail,0,Rail,Route_B,652.12
+Furniture,SKU000013,898.24,815,37,33234.88,Senior,403,24,54,8,DHL,88.85,Supplier_D,India,11,625,8,110.58,Fail,37,Rail,Route_D,290.3
+Clothing,SKU000014,584.88,705,112,65506.56,Adult,162,16,189,9,Local Courier,14.64,Supplier_A,India,1,398,21,338.48,Fail,19,Rail,Route_D,364.59
+Furniture,SKU000015,746.73,469,195,145612.35,Senior,21,14,158,6,FedEx,67.47,Supplier_A,Germany,22,776,27,292.79,Pass,33,Air,Route_B,397.43
+Furniture,SKU000016,648.65,515,367,238054.55,Senior,191,17,17,12,Local Courier,51.79,Supplier_B,Brazil,14,373,6,113.72,Pass,40,Air,Route_D,385.02
+Automotive,SKU000017,337.44,980,302,101906.88,Senior,160,3,128,2,DHL,96.83,Supplier_B,China,3,872,46,482.54,Fail,49,Rail,Route_C,836.74
+Electronics,SKU000018,990.15,392,450,445567.5,Senior,245,16,39,13,FedEx,29.15,Supplier_C,China,3,818,25,161.74,Fail,12,Rail,Route_B,294.43
+Food,SKU000019,15.13,882,36,544.68,Senior,142,28,98,2,Local Courier,80.84,Supplier_C,Germany,25,698,22,331.98,Fail,21,Air,Route_D,626.39
+Automotive,SKU000020,48.45,571,271,13129.95,Youth,102,4,6,13,Local Courier,39.22,Supplier_D,Germany,23,936,52,80.99,Fail,12,Sea,Route_D,281.66
+Clothing,SKU000021,717.45,740,147,105465.15,Adult,116,23,127,9,Local Courier,80.54,Supplier_A,USA,26,634,1,150.0,Pass,33,Rail,Route_B,367.84
+Automotive,SKU000022,102.93,789,89,9160.77,Youth,246,3,76,10,Local Courier,67.72,Supplier_C,Brazil,22,697,29,154.37,Fail,27,Air,Route_C,509.0
+Clothing,SKU000023,50.32,431,238,11976.16,Youth,550,4,33,14,FedEx,98.05,Supplier_A,China,10,758,5,104.16,Fail,33,Rail,Route_C,217.19
+Food,SKU000024,25.15,15,147,3697.05,Senior,257,17,128,11,Local Courier,52.8,Supplier_D,India,18,675,33,431.12,Pass,42,Air,Route_D,684.94
+Food,SKU000025,392.24,606,417,163564.08,Adult,897,29,35,7,DHL,66.89,Supplier_B,Brazil,26,970,26,119.21,Fail,33,Road,Route_A,275.55
+Food,SKU000026,501.08,728,314,157339.12,Youth,760,4,138,5,DHL,71.19,Supplier_D,Germany,17,99,48,321.89,Fail,17,Air,Route_C,657.55
+Automotive,SKU000027,584.74,278,151,88295.74,Youth,866,9,30,1,DHL,93.42,Supplier_B,India,16,729,22,432.04,Pass,18,Air,Route_D,659.87
+Food,SKU000028,20.73,850,233,4830.09,Adult,366,16,117,5,UPS,85.48,Supplier_D,USA,20,891,21,190.35,Fail,22,Rail,Route_A,563.3
+Automotive,SKU000029,122.33,162,181,22141.73,Senior,732,11,75,2,UPS,51.97,Supplier_D,USA,10,954,44,47.63,Pass,37,Road,Route_B,268.96
+Automotive,SKU000030,703.96,164,170,119673.2,Adult,338,8,109,1,FedEx,42.68,Supplier_D,USA,7,217,45,448.11,Fail,35,Sea,Route_D,543.31
+Furniture,SKU000031,92.67,38,445,41238.15,Adult,450,13,141,2,Local Courier,40.91,Supplier_B,China,20,476,8,358.44,Pass,40,Road,Route_A,481.48
+Electronics,SKU000032,684.23,933,348,238112.04,Youth,133,26,44,13,Local Courier,96.41,Supplier_A,Brazil,15,149,16,199.94,Fail,20,Road,Route_D,389.21
+Electronics,SKU000033,83.06,525,227,18854.62,Senior,414,1,117,6,FedEx,71.06,Supplier_C,USA,11,12,10,56.21,Fail,15,Rail,Route_B,185.47
+Clothing,SKU000034,461.1,315,156,71931.6,Adult,539,28,101,9,Local Courier,36.89,Supplier_D,Germany,22,959,17,101.45,Pass,32,Air,Route_D,335.93
+Clothing,SKU000035,606.75,882,240,145620.0,Youth,814,25,194,10,Local Courier,20.45,Supplier_B,China,27,877,5,457.25,Pass,32,Sea,Route_A,726.24
+Furniture,SKU000036,485.57,794,239,116051.23,Youth,460,1,98,9,UPS,19.29,Supplier_C,USA,21,823,6,305.18,Fail,16,Air,Route_C,444.93
+Clothing,SKU000037,752.41,82,259,194874.19,Youth,84,14,110,1,UPS,57.77,Supplier_A,Brazil,4,446,1,389.11,Pass,39,Rail,Route_B,730.86
+Furniture,SKU000038,364.58,890,72,26249.76,Adult,267,1,54,12,DHL,7.11,Supplier_B,Germany,25,401,48,259.12,Pass,46,Road,Route_C,414.33
+Food,SKU000039,786.82,737,398,313154.36,Adult,305,2,82,14,UPS,71.89,Supplier_C,Germany,2,308,57,122.22,Fail,32,Rail,Route_C,243.66
+Clothing,SKU000040,402.58,183,247,99437.26,Youth,329,17,84,8,DHL,54.74,Supplier_B,Brazil,2,205,43,354.87,Pass,47,Road,Route_C,650.59
+Food,SKU000041,541.89,359,151,81825.39,Youth,194,3,155,13,Local Courier,17.16,Supplier_B,Brazil,26,51,19,92.91,Pass,4,Sea,Route_D,160.33
+Clothing,SKU000042,354.14,45,22,7791.08,Adult,944,14,45,11,DHL,13.43,Supplier_B,USA,15,121,22,77.91,Pass,29,Road,Route_C,234.97
+Automotive,SKU000043,383.51,691,337,129242.87,Senior,302,24,14,10,Local Courier,31.3,Supplier_C,China,13,666,14,406.98,Pass,6,Road,Route_C,665.28
+Furniture,SKU000044,846.0,882,363,307098.0,Senior,191,25,119,5,Local Courier,55.55,Supplier_B,USA,17,231,22,71.44,Fail,43,Air,Route_A,266.74
+Food,SKU000045,349.5,110,25,8737.5,Adult,33,15,8,8,DHL,69.51,Supplier_D,Germany,10,425,37,398.8,Fail,25,Rail,Route_B,622.86
+Automotive,SKU000046,251.91,709,315,79351.65,Adult,502,16,4,14,UPS,98.72,Supplier_B,USA,23,899,51,310.77,Pass,39,Air,Route_D,488.29
+Electronics,SKU000047,997.28,605,6,5983.68,Adult,946,25,194,11,Local Courier,42.8,Supplier_B,Germany,13,300,5,485.35,Fail,25,Sea,Route_D,789.15
+Automotive,SKU000048,431.18,893,225,97015.5,Senior,510,4,77,11,UPS,74.94,Supplier_A,China,24,10,5,274.32,Pass,9,Rail,Route_B,564.36
+Electronics,SKU000049,329.13,970,130,42786.9,Senior,919,6,163,14,UPS,13.35,Supplier_A,Brazil,28,236,50,86.64,Fail,10,Air,Route_B,110.78
+Automotive,SKU000050,189.42,839,35,6629.7,Senior,872,5,14,12,FedEx,93.01,Supplier_C,Brazil,5,5,19,366.37,Pass,13,Sea,Route_B,483.33
+Furniture,SKU000051,365.24,636,237,86561.88,Adult,864,23,63,1,DHL,60.89,Supplier_A,USA,15,503,2,347.83,Fail,39,Rail,Route_C,549.79
+Food,SKU000052,547.42,14,198,108389.16,Senior,668,1,155,4,DHL,94.28,Supplier_B,USA,1,997,27,321.3,Pass,32,Sea,Route_D,522.7
+Automotive,SKU000053,574.19,158,10,5741.9,Senior,227,13,180,8,UPS,51.93,Supplier_A,Brazil,29,47,4,382.22,Fail,44,Sea,Route_C,474.0
+Food,SKU000054,644.74,10,243,156671.82,Adult,841,8,38,6,Local Courier,58.72,Supplier_C,China,14,363,12,363.77,Fail,12,Rail,Route_B,606.21
+Food,SKU000055,109.79,323,481,52808.99,Youth,887,5,72,10,DHL,6.72,Supplier_D,China,9,51,29,438.62,Fail,39,Air,Route_B,725.65
+Electronics,SKU000056,911.58,0,257,234276.06,Senior,949,23,115,8,UPS,15.76,Supplier_A,USA,21,137,10,492.72,Fail,25,Air,Route_C,761.76
+Furniture,SKU000057,404.19,417,25,10104.75,Senior,528,11,187,12,UPS,87.03,Supplier_C,USA,7,180,6,463.02,Pass,23,Air,Route_A,695.1
+Electronics,SKU000058,782.69,83,491,384300.79,Youth,688,20,118,6,Local Courier,65.07,Supplier_C,Brazil,8,561,7,26.29,Pass,31,Air,Route_B,293.79
+Electronics,SKU000059,752.46,428,379,285182.34,Youth,285,16,168,3,FedEx,80.98,Supplier_A,Germany,15,194,54,187.71,Fail,48,Sea,Route_B,414.48
+Furniture,SKU000060,564.04,799,319,179928.76,Adult,457,19,110,2,Local Courier,14.78,Supplier_A,India,18,391,29,180.49,Fail,0,Air,Route_C,227.17
+Automotive,SKU000061,261.35,578,471,123095.85,Senior,608,28,8,2,UPS,68.83,Supplier_D,Germany,16,452,52,29.46,Pass,20,Sea,Route_C,138.48
+Furniture,SKU000062,330.75,623,466,154129.5,Youth,914,4,29,12,FedEx,6.24,Supplier_B,USA,15,709,20,61.04,Pass,41,Road,Route_B,137.57
+Electronics,SKU000063,369.43,225,119,43962.17,Youth,939,3,86,12,Local Courier,30.47,Supplier_A,China,24,59,46,319.59,Pass,31,Air,Route_B,478.79
+Electronics,SKU000064,32.24,757,14,451.36,Adult,234,14,4,10,FedEx,75.46,Supplier_A,Brazil,2,727,37,355.45,Pass,5,Sea,Route_D,557.65
+Clothing,SKU000065,126.57,587,356,45058.92,Senior,628,10,86,5,UPS,52.32,Supplier_A,Germany,8,610,12,52.24,Pass,6,Sea,Route_A,232.08
+Food,SKU000066,839.73,821,469,393833.37,Senior,704,19,181,4,UPS,41.4,Supplier_B,Brazil,21,779,40,269.08,Pass,35,Air,Route_C,334.1
+Automotive,SKU000067,304.15,311,227,69042.05,Youth,761,4,148,3,UPS,95.18,Supplier_D,Germany,17,958,59,210.39,Pass,42,Sea,Route_A,592.26
+Furniture,SKU000068,773.2,615,73,56443.6,Adult,24,7,35,3,FedEx,12.14,Supplier_A,India,12,435,30,369.53,Fail,33,Rail,Route_C,535.36
+Electronics,SKU000069,321.45,814,443,142402.35,Adult,591,24,83,8,UPS,92.14,Supplier_A,USA,23,485,54,85.67,Fail,5,Rail,Route_A,463.38
+Clothing,SKU000070,904.33,15,268,242360.44,Senior,400,23,26,5,FedEx,26.01,Supplier_B,Brazil,7,137,51,494.08,Fail,7,Sea,Route_C,803.87
+Furniture,SKU000071,944.82,489,82,77475.24,Senior,272,14,159,8,UPS,75.78,Supplier_D,India,13,98,3,46.34,Pass,42,Rail,Route_B,264.11
+Electronics,SKU000072,727.52,396,364,264817.28,Adult,160,16,170,12,FedEx,59.38,Supplier_B,Germany,10,546,30,405.91,Pass,12,Air,Route_B,631.43
+Electronics,SKU000073,939.68,476,227,213307.36,Adult,244,12,185,8,Local Courier,11.65,Supplier_C,USA,10,926,25,24.55,Pass,38,Rail,Route_A,61.48
+Food,SKU000074,734.95,145,177,130086.15,Adult,292,25,176,1,DHL,15.5,Supplier_B,USA,15,817,57,190.22,Fail,3,Rail,Route_C,299.02
+Furniture,SKU000075,950.46,61,61,57978.06,Youth,225,25,199,4,Local Courier,29.6,Supplier_C,India,29,575,54,302.51,Pass,44,Sea,Route_B,626.99
+Automotive,SKU000076,56.48,772,313,17678.24,Adult,46,23,177,9,UPS,25.95,Supplier_D,China,17,573,59,109.49,Fail,34,Sea,Route_B,371.52
+Automotive,SKU000077,699.06,88,216,150996.96,Youth,579,14,101,2,UPS,90.26,Supplier_A,Germany,27,988,29,242.42,Pass,2,Air,Route_B,523.33
+Clothing,SKU000078,863.51,983,9,7771.59,Senior,37,8,133,10,FedEx,36.26,Supplier_B,Brazil,28,688,13,467.16,Fail,4,Air,Route_A,726.63
+Clothing,SKU000079,70.9,39,301,21340.9,Senior,972,13,33,6,Local Courier,50.66,Supplier_C,India,1,571,59,304.36,Fail,40,Air,Route_C,604.18
+Automotive,SKU000080,246.3,746,181,44580.3,Youth,825,25,31,7,FedEx,69.61,Supplier_B,Germany,21,670,39,316.93,Pass,17,Rail,Route_B,614.83
+Furniture,SKU000081,833.81,112,477,397727.37,Youth,16,8,98,12,Local Courier,29.58,Supplier_D,Brazil,3,326,19,112.7,Fail,6,Sea,Route_A,176.67
+Food,SKU000082,963.36,915,319,307311.84,Adult,323,27,192,1,Local Courier,42.25,Supplier_B,USA,10,886,1,106.16,Fail,25,Rail,Route_C,376.98
+Furniture,SKU000083,853.89,947,270,230550.3,Youth,459,7,29,11,DHL,97.48,Supplier_B,Germany,11,570,23,485.06,Fail,33,Sea,Route_B,809.94
+Automotive,SKU000084,997.15,156,465,463674.75,Senior,883,2,175,14,Local Courier,14.71,Supplier_B,Germany,27,707,17,430.02,Fail,43,Rail,Route_D,607.57
+Electronics,SKU000085,733.96,452,303,222389.88,Senior,506,1,58,12,FedEx,44.87,Supplier_C,China,29,163,49,326.49,Pass,23,Rail,Route_B,496.66
+Automotive,SKU000086,865.71,308,208,180067.68,Senior,26,14,50,4,UPS,56.61,Supplier_C,Brazil,12,693,24,96.44,Fail,2,Rail,Route_B,222.12
+Food,SKU000087,467.48,520,222,103780.56,Adult,943,25,188,6,FedEx,16.14,Supplier_A,Brazil,2,344,8,80.09,Pass,12,Air,Route_D,305.04
+Furniture,SKU000088,469.95,300,478,224636.1,Youth,800,28,102,9,Local Courier,42.29,Supplier_C,Germany,24,553,17,250.37,Fail,45,Rail,Route_C,476.67
+Clothing,SKU000089,503.9,864,86,43335.4,Adult,224,1,158,1,DHL,24.98,Supplier_D,China,22,103,2,186.09,Fail,38,Sea,Route_B,446.05
+Furniture,SKU000090,696.26,316,143,99565.18,Senior,634,6,9,6,DHL,24.01,Supplier_C,USA,18,716,8,100.39,Fail,49,Rail,Route_B,164.72
+Food,SKU000091,785.59,389,111,87200.49,Adult,21,26,127,3,UPS,82.41,Supplier_A,India,10,14,11,58.46,Fail,11,Road,Route_D,410.37
+Automotive,SKU000092,167.95,903,301,50552.95,Youth,630,21,183,3,Local Courier,63.5,Supplier_B,China,19,662,37,177.93,Fail,40,Road,Route_C,387.78
+Electronics,SKU000093,90.71,902,243,22042.53,Youth,861,21,159,10,DHL,69.62,Supplier_D,India,5,516,28,54.66,Fail,19,Rail,Route_D,143.17
+Food,SKU000094,547.87,577,435,238323.45,Senior,417,4,6,7,FedEx,59.97,Supplier_C,Germany,26,246,12,230.54,Pass,44,Sea,Route_D,510.83
+Clothing,SKU000095,837.64,939,225,188469.0,Adult,333,2,119,5,DHL,17.5,Supplier_B,Brazil,9,318,54,363.6,Fail,46,Sea,Route_D,654.72
+Electronics,SKU000096,583.62,27,84,49024.08,Adult,162,5,5,1,Local Courier,61.33,Supplier_D,India,13,919,47,98.49,Pass,10,Sea,Route_C,283.23
+Electronics,SKU000097,447.6,132,80,35808.0,Senior,971,1,57,6,Local Courier,54.38,Supplier_D,USA,11,933,47,181.76,Pass,11,Air,Route_A,486.52
+Furniture,SKU000098,845.73,956,44,37212.12,Adult,333,2,37,4,FedEx,47.41,Supplier_A,USA,23,35,6,434.82,Pass,4,Air,Route_A,654.09
+Furniture,SKU000099,588.82,125,12,7065.84,Adult,216,18,29,9,UPS,19.09,Supplier_C,Germany,18,919,44,493.58,Fail,19,Road,Route_D,802.55
+Clothing,SKU000100,141.39,340,308,43548.12,Youth,775,29,96,6,DHL,71.94,Supplier_C,China,1,311,55,116.89,Fail,42,Sea,Route_B,394.13
+Furniture,SKU000101,502.2,839,145,72819.0,Youth,813,4,33,1,UPS,83.93,Supplier_C,Brazil,16,69,41,435.01,Fail,27,Sea,Route_B,751.81
+Electronics,SKU000102,608.9,756,63,38360.7,Youth,158,9,68,2,DHL,97.83,Supplier_B,India,6,19,6,215.32,Fail,17,Air,Route_A,575.67
+Electronics,SKU000103,324.02,724,365,118267.3,Senior,64,12,199,5,UPS,82.69,Supplier_D,Brazil,25,417,49,77.7,Fail,48,Road,Route_D,328.29
+Electronics,SKU000104,24.52,2,267,6546.84,Youth,793,8,48,2,FedEx,62.33,Supplier_D,Brazil,29,154,25,340.74,Fail,4,Sea,Route_D,592.72
+Clothing,SKU000105,584.37,363,300,175311.0,Senior,426,13,21,7,UPS,50.29,Supplier_C,Brazil,28,399,25,209.3,Fail,10,Road,Route_C,428.92
+Automotive,SKU000106,205.18,563,141,28930.38,Adult,538,29,156,3,Local Courier,38.4,Supplier_D,China,4,670,18,68.68,Fail,48,Air,Route_D,257.98
+Automotive,SKU000107,824.94,158,350,288729.0,Senior,958,24,170,13,FedEx,22.21,Supplier_D,India,20,452,54,346.94,Pass,0,Rail,Route_D,431.77
+Food,SKU000108,531.23,904,47,24967.81,Adult,520,15,10,8,FedEx,95.38,Supplier_A,Brazil,10,584,24,308.77,Fail,48,Sea,Route_C,651.71
+Electronics,SKU000109,782.72,145,50,39136.0,Senior,675,10,183,2,DHL,74.54,Supplier_C,USA,3,108,34,428.56,Pass,20,Air,Route_B,707.81
+Electronics,SKU000110,33.4,589,143,4776.2,Youth,508,25,153,2,Local Courier,26.87,Supplier_C,Brazil,18,835,42,118.97,Fail,38,Air,Route_A,340.85
+Clothing,SKU000111,25.66,287,280,7184.8,Senior,620,14,36,8,DHL,17.2,Supplier_A,India,3,73,8,69.97,Pass,5,Air,Route_C,307.23
+Automotive,SKU000112,78.73,775,49,3857.77,Adult,711,18,67,6,Local Courier,84.03,Supplier_A,China,3,342,6,341.41,Fail,22,Rail,Route_B,455.72
+Food,SKU000113,369.31,441,291,107469.21,Youth,844,29,31,9,UPS,74.41,Supplier_D,China,25,55,16,243.3,Fail,16,Rail,Route_D,345.15
+Automotive,SKU000114,981.42,979,3,2944.26,Youth,632,21,84,6,FedEx,93.08,Supplier_B,USA,21,784,12,132.63,Fail,33,Air,Route_B,351.51
+Furniture,SKU000115,126.47,760,151,19096.97,Youth,448,11,67,4,FedEx,30.0,Supplier_C,China,4,466,55,192.87,Fail,34,Sea,Route_C,258.29
+Clothing,SKU000116,578.84,677,316,182913.44,Adult,428,3,158,8,FedEx,85.89,Supplier_B,Germany,16,7,52,120.09,Fail,8,Road,Route_A,485.85
+Clothing,SKU000117,32.66,536,347,11333.02,Adult,792,29,54,1,Local Courier,71.02,Supplier_C,USA,14,336,54,186.13,Fail,2,Road,Route_A,550.08
+Electronics,SKU000118,826.95,78,141,116599.95,Youth,955,12,32,12,DHL,39.92,Supplier_C,India,18,989,6,52.72,Fail,28,Road,Route_B,110.13
+Clothing,SKU000119,606.53,344,151,91586.03,Adult,381,11,178,13,UPS,19.44,Supplier_D,USA,23,83,9,49.45,Pass,20,Air,Route_D,305.31
+Food,SKU000120,310.24,614,371,115099.04,Youth,100,7,124,4,DHL,21.89,Supplier_D,India,28,422,39,351.98,Fail,36,Rail,Route_C,563.1
+Automotive,SKU000121,455.29,597,483,219905.07,Youth,509,23,130,14,UPS,39.94,Supplier_A,Brazil,10,471,58,218.78,Fail,38,Air,Route_A,508.71
+Automotive,SKU000122,330.27,671,474,156547.98,Youth,994,17,188,11,UPS,27.91,Supplier_A,India,23,629,26,488.42,Fail,3,Sea,Route_D,758.78
+Clothing,SKU000123,251.04,20,82,20585.28,Adult,396,17,105,1,Local Courier,50.22,Supplier_A,USA,1,130,48,200.43,Pass,32,Sea,Route_B,375.05
+Furniture,SKU000124,48.04,725,444,21329.76,Youth,78,17,188,7,Local Courier,79.21,Supplier_A,Germany,5,416,44,416.06,Pass,22,Air,Route_D,648.95
+Electronics,SKU000125,51.26,644,87,4459.62,Youth,231,26,159,14,Local Courier,73.05,Supplier_C,India,15,211,7,54.6,Pass,27,Road,Route_C,158.31
+Food,SKU000126,418.01,336,261,109100.61,Senior,647,8,153,9,FedEx,67.73,Supplier_C,China,3,561,36,386.9,Fail,3,Sea,Route_A,541.49
+Food,SKU000127,647.47,651,378,244743.66,Senior,487,2,118,13,DHL,50.43,Supplier_D,India,2,523,10,449.99,Pass,16,Rail,Route_B,603.86
+Clothing,SKU000128,232.37,789,153,35552.61,Adult,979,21,172,3,FedEx,40.72,Supplier_A,Brazil,3,122,32,284.04,Fail,38,Air,Route_D,447.47
+Food,SKU000129,919.74,735,18,16555.32,Senior,255,22,150,11,DHL,65.43,Supplier_B,India,29,781,18,126.11,Fail,28,Air,Route_C,485.28
+Automotive,SKU000130,100.95,277,50,5047.5,Senior,420,29,97,8,UPS,25.28,Supplier_C,Germany,23,413,30,262.81,Pass,43,Road,Route_A,541.89
+Food,SKU000131,763.51,260,111,84749.61,Senior,448,4,104,3,Local Courier,20.28,Supplier_D,China,2,491,25,287.86,Fail,20,Rail,Route_B,553.55
+Food,SKU000132,619.83,597,411,254750.13,Adult,601,26,54,12,DHL,70.35,Supplier_B,USA,2,437,57,200.12,Fail,10,Rail,Route_C,436.69
+Automotive,SKU000133,843.55,131,70,59048.5,Adult,535,22,154,5,FedEx,88.28,Supplier_A,Brazil,10,38,46,498.24,Fail,44,Rail,Route_A,703.33
+Clothing,SKU000134,592.32,54,4,2369.28,Adult,535,2,158,2,UPS,53.46,Supplier_C,India,28,915,49,367.23,Pass,45,Road,Route_B,460.89
+Furniture,SKU000135,698.46,431,76,53082.96,Youth,739,23,113,7,DHL,79.57,Supplier_B,India,17,763,28,359.69,Pass,46,Road,Route_A,677.96
+Furniture,SKU000136,933.78,398,301,281067.78,Adult,558,14,124,11,UPS,21.48,Supplier_A,China,16,837,57,326.03,Fail,9,Sea,Route_C,501.4
+Furniture,SKU000137,35.93,876,113,4060.09,Senior,756,19,170,3,FedEx,60.65,Supplier_B,Germany,5,349,37,301.51,Fail,48,Air,Route_B,574.48
+Clothing,SKU000138,937.98,930,356,333920.88,Youth,791,25,100,6,DHL,17.68,Supplier_B,India,12,188,57,58.69,Pass,19,Rail,Route_A,297.47
+Furniture,SKU000139,957.05,950,414,396218.7,Adult,631,10,80,6,UPS,31.86,Supplier_B,USA,13,582,44,41.41,Pass,44,Rail,Route_D,93.79
+Electronics,SKU000140,56.04,986,338,18941.52,Senior,69,15,160,8,UPS,91.11,Supplier_D,Brazil,10,666,44,86.84,Fail,13,Air,Route_A,342.35
+Electronics,SKU000141,981.48,914,82,80481.36,Senior,856,21,128,12,DHL,18.77,Supplier_A,USA,1,178,53,368.07,Fail,41,Air,Route_C,452.29
+Clothing,SKU000142,686.92,42,289,198519.88,Youth,422,22,177,1,FedEx,54.72,Supplier_B,China,1,842,21,75.09,Pass,1,Sea,Route_D,389.25
+Food,SKU000143,223.93,343,330,73896.9,Senior,935,6,188,11,FedEx,48.92,Supplier_C,Germany,17,960,32,217.65,Pass,20,Rail,Route_B,465.35
+Food,SKU000144,336.91,603,366,123309.06,Adult,922,29,168,10,Local Courier,76.64,Supplier_B,USA,2,921,56,28.61,Fail,2,Rail,Route_D,151.86
+Clothing,SKU000145,543.31,426,227,123331.37,Senior,708,19,11,8,Local Courier,15.02,Supplier_B,India,28,297,36,335.25,Pass,20,Rail,Route_C,598.68
+Food,SKU000146,646.25,453,399,257853.75,Adult,774,16,131,13,UPS,91.93,Supplier_C,China,11,40,38,275.85,Pass,27,Air,Route_C,423.59
+Furniture,SKU000147,192.38,543,101,19430.38,Youth,523,11,46,7,Local Courier,74.6,Supplier_A,Brazil,23,533,30,413.78,Pass,33,Rail,Route_D,589.2
+Furniture,SKU000148,883.11,352,223,196933.53,Youth,915,2,154,14,FedEx,67.33,Supplier_A,Germany,29,476,29,82.32,Pass,37,Sea,Route_B,358.84
+Electronics,SKU000149,713.14,724,428,305223.92,Adult,981,3,76,12,FedEx,98.87,Supplier_B,Brazil,28,760,26,452.62,Fail,32,Air,Route_C,750.47
+Electronics,SKU000150,150.55,836,41,6172.55,Senior,861,15,91,3,DHL,75.27,Supplier_D,Brazil,16,930,2,111.81,Pass,39,Rail,Route_D,375.08
+Furniture,SKU000151,684.85,515,454,310921.9,Adult,920,15,38,5,UPS,86.3,Supplier_A,Brazil,21,302,52,129.05,Fail,35,Rail,Route_A,468.09
+Furniture,SKU000152,768.4,218,355,272782.0,Senior,442,27,98,8,FedEx,10.61,Supplier_B,India,21,840,35,451.45,Pass,29,Road,Route_B,660.78
+Electronics,SKU000153,484.28,82,369,178699.32,Adult,946,3,170,3,DHL,8.99,Supplier_D,India,13,327,14,375.15,Pass,8,Road,Route_D,660.38
+Automotive,SKU000154,831.1,675,275,228552.5,Youth,285,9,64,1,Local Courier,87.91,Supplier_D,USA,14,203,53,74.04,Pass,40,Road,Route_B,376.02
+Automotive,SKU000155,745.76,621,196,146168.96,Adult,936,24,127,7,Local Courier,11.13,Supplier_A,USA,16,670,12,441.07,Pass,10,Rail,Route_B,716.61
+Food,SKU000156,857.14,928,255,218570.7,Youth,200,29,137,4,UPS,67.59,Supplier_A,China,24,480,1,141.11,Fail,44,Road,Route_C,282.57
+Clothing,SKU000157,91.38,819,438,40024.44,Youth,405,8,21,3,FedEx,46.29,Supplier_D,USA,29,179,4,391.46,Pass,6,Rail,Route_D,622.31
+Clothing,SKU000158,241.84,346,76,18379.84,Senior,360,1,72,7,FedEx,51.33,Supplier_B,USA,18,913,12,333.07,Fail,25,Road,Route_D,670.05
+Furniture,SKU000159,246.47,431,362,89222.14,Youth,851,24,177,13,DHL,97.3,Supplier_B,USA,14,881,8,179.05,Pass,19,Rail,Route_A,426.14
+Electronics,SKU000160,345.47,776,341,117805.27,Youth,816,9,17,8,DHL,46.66,Supplier_C,Germany,7,183,41,124.88,Pass,12,Rail,Route_C,296.61
+Food,SKU000161,54.41,18,395,21491.95,Youth,108,12,189,1,DHL,17.49,Supplier_B,India,26,453,8,151.87,Pass,26,Sea,Route_C,293.79
+Clothing,SKU000162,720.4,323,431,310492.4,Adult,672,4,82,5,UPS,10.65,Supplier_C,India,8,84,49,309.82,Pass,11,Sea,Route_C,529.58
+Furniture,SKU000163,361.22,842,423,152796.06,Youth,265,14,51,6,DHL,44.2,Supplier_A,India,3,84,6,330.13,Pass,1,Air,Route_B,571.8
+Furniture,SKU000164,830.73,234,350,290755.5,Youth,310,13,101,5,FedEx,18.5,Supplier_A,USA,23,408,57,25.62,Fail,27,Air,Route_B,176.51
+Clothing,SKU000165,853.32,29,420,358394.4,Adult,799,3,195,12,Local Courier,68.93,Supplier_C,USA,23,360,11,152.18,Fail,31,Sea,Route_C,319.94
+Food,SKU000166,605.06,932,100,60506.0,Senior,195,5,56,1,DHL,42.33,Supplier_C,India,19,669,10,272.39,Fail,17,Rail,Route_C,473.11
+Automotive,SKU000167,347.2,391,479,166308.8,Adult,687,20,184,12,FedEx,80.21,Supplier_A,India,17,877,50,306.07,Pass,29,Rail,Route_D,425.65
+Furniture,SKU000168,510.4,447,75,38280.0,Senior,233,19,50,6,UPS,17.9,Supplier_A,Brazil,10,485,58,67.67,Pass,36,Sea,Route_D,156.14
+Automotive,SKU000169,320.83,76,87,27912.21,Senior,430,20,145,13,Local Courier,47.19,Supplier_D,India,5,165,41,497.53,Pass,12,Sea,Route_A,712.88
+Automotive,SKU000170,764.28,562,379,289662.12,Adult,496,21,174,12,DHL,84.66,Supplier_D,Germany,7,836,51,190.97,Pass,27,Road,Route_D,525.41
+Electronics,SKU000171,999.72,98,397,396888.84,Adult,103,22,152,10,UPS,64.49,Supplier_A,Brazil,8,284,5,254.67,Pass,36,Rail,Route_B,445.68
+Food,SKU000172,235.47,245,64,15070.08,Youth,757,11,5,1,Local Courier,61.34,Supplier_D,USA,14,524,6,307.58,Pass,18,Sea,Route_D,481.42
+Furniture,SKU000173,102.74,416,308,31643.92,Adult,215,23,143,11,UPS,87.04,Supplier_D,USA,19,754,17,302.59,Pass,13,Road,Route_B,508.48
+Electronics,SKU000174,449.02,839,175,78578.5,Youth,848,17,113,1,Local Courier,77.63,Supplier_D,Germany,6,323,59,295.29,Pass,12,Road,Route_B,660.17
+Furniture,SKU000175,228.54,565,208,47536.32,Adult,809,21,194,9,Local Courier,77.45,Supplier_C,USA,15,163,19,466.04,Fail,7,Sea,Route_A,562.35
+Electronics,SKU000176,98.91,910,30,2967.3,Youth,140,8,136,5,Local Courier,6.36,Supplier_D,USA,1,676,35,374.18,Fail,39,Road,Route_A,632.44
+Furniture,SKU000177,725.92,583,462,335375.04,Senior,909,28,173,2,DHL,43.72,Supplier_A,Germany,27,358,16,215.41,Fail,39,Air,Route_C,288.27
+Automotive,SKU000178,843.65,183,380,320587.0,Senior,926,28,34,7,UPS,72.17,Supplier_D,Germany,22,733,39,44.11,Pass,38,Air,Route_A,147.42
+Electronics,SKU000179,644.07,725,437,281458.59,Senior,336,23,23,14,FedEx,8.2,Supplier_B,India,8,566,52,123.02,Fail,31,Sea,Route_B,261.9
+Food,SKU000180,468.54,204,366,171485.64,Senior,470,8,12,7,UPS,83.14,Supplier_B,China,18,760,34,405.9,Pass,10,Air,Route_D,659.27
+Electronics,SKU000181,408.42,342,441,180113.22,Adult,775,9,134,5,Local Courier,5.01,Supplier_A,Brazil,28,651,57,265.34,Pass,42,Road,Route_A,293.94
+Furniture,SKU000182,844.28,176,428,361351.84,Adult,623,24,179,5,DHL,59.32,Supplier_B,China,29,929,27,455.46,Pass,9,Road,Route_C,798.25
+Electronics,SKU000183,261.69,451,235,61497.15,Senior,792,9,21,4,UPS,68.31,Supplier_C,India,5,810,17,483.7,Pass,47,Road,Route_D,782.71
+Food,SKU000184,867.16,872,355,307841.8,Senior,12,18,141,4,UPS,48.48,Supplier_B,USA,9,166,11,120.26,Fail,21,Air,Route_D,285.67
+Food,SKU000185,681.04,273,173,117819.92,Senior,27,6,172,5,Local Courier,8.41,Supplier_D,USA,4,533,43,209.47,Pass,12,Air,Route_A,497.81
+Automotive,SKU000186,120.4,676,138,16615.2,Adult,791,2,81,4,FedEx,56.66,Supplier_B,Germany,25,387,47,67.94,Fail,16,Rail,Route_B,334.13
+Electronics,SKU000187,274.01,851,29,7946.29,Senior,155,16,175,1,Local Courier,49.09,Supplier_D,China,12,795,54,482.48,Pass,41,Road,Route_C,692.09
+Electronics,SKU000188,809.08,32,162,131070.96,Senior,953,7,57,14,Local Courier,22.27,Supplier_D,Germany,21,484,13,229.04,Pass,35,Road,Route_C,357.62
+Automotive,SKU000189,33.36,213,331,11042.16,Senior,643,8,195,13,DHL,83.83,Supplier_A,China,2,412,13,310.95,Pass,22,Rail,Route_B,489.21
+Clothing,SKU000190,586.39,330,104,60984.56,Senior,799,28,22,9,DHL,94.56,Supplier_C,China,12,199,42,396.89,Pass,25,Air,Route_B,788.94
+Food,SKU000191,322.0,970,339,109158.0,Senior,832,17,175,4,FedEx,18.96,Supplier_D,India,25,559,31,409.34,Pass,45,Sea,Route_B,622.73
+Electronics,SKU000192,155.83,945,5,779.15,Adult,922,2,15,13,FedEx,52.24,Supplier_A,Brazil,6,294,22,130.52,Fail,17,Sea,Route_B,205.68
+Food,SKU000193,188.5,492,223,42035.5,Senior,619,1,75,13,FedEx,9.17,Supplier_C,India,12,582,41,99.56,Fail,3,Road,Route_D,247.94
+Automotive,SKU000194,994.87,600,320,318358.4,Adult,18,23,55,6,FedEx,95.54,Supplier_B,China,6,260,44,270.82,Pass,28,Road,Route_A,439.9
+Automotive,SKU000195,944.26,361,107,101035.82,Adult,351,4,94,1,UPS,42.54,Supplier_C,USA,27,596,24,477.39,Fail,21,Air,Route_B,810.38
+Clothing,SKU000196,607.03,254,421,255559.63,Senior,980,24,170,12,Local Courier,5.86,Supplier_B,Germany,22,613,27,191.37,Pass,28,Road,Route_D,475.83
+Clothing,SKU000197,665.81,498,10,6658.1,Youth,671,25,93,7,DHL,90.63,Supplier_C,India,20,629,30,93.83,Pass,34,Air,Route_C,481.59
+Automotive,SKU000198,581.35,90,206,119758.1,Adult,323,1,114,1,FedEx,64.09,Supplier_B,Brazil,20,628,23,496.37,Fail,10,Air,Route_A,682.49
+Automotive,SKU000199,236.41,579,193,45627.13,Youth,255,11,56,3,DHL,21.65,Supplier_C,India,26,883,19,436.05,Pass,6,Road,Route_C,549.62
+Food,SKU000200,946.99,398,40,37879.6,Adult,627,13,136,9,Local Courier,43.09,Supplier_C,India,14,505,27,386.29,Fail,14,Road,Route_A,678.1
+Clothing,SKU000201,465.4,988,367,170801.8,Adult,3,3,34,9,DHL,82.03,Supplier_C,Brazil,24,628,23,421.2,Pass,4,Road,Route_B,609.57
+Automotive,SKU000202,551.23,824,169,93157.87,Adult,679,7,103,6,DHL,5.0,Supplier_A,India,3,384,51,219.95,Fail,46,Rail,Route_D,386.48
+Clothing,SKU000203,316.98,305,499,158173.02,Adult,701,5,25,11,UPS,67.99,Supplier_B,USA,16,379,47,376.11,Fail,35,Road,Route_D,700.14
+Clothing,SKU000204,756.71,201,213,161179.23,Senior,161,9,139,10,FedEx,56.53,Supplier_A,USA,4,560,52,91.81,Pass,24,Road,Route_A,268.74
+Electronics,SKU000205,564.49,894,241,136042.09,Adult,103,15,96,7,UPS,53.82,Supplier_B,USA,15,407,58,264.27,Pass,16,Sea,Route_C,435.18
+Furniture,SKU000206,61.38,336,73,4480.74,Senior,560,12,112,13,UPS,37.81,Supplier_D,USA,17,963,26,181.09,Pass,35,Rail,Route_D,512.67
+Clothing,SKU000207,737.1,800,402,296314.2,Adult,673,29,132,8,UPS,6.53,Supplier_A,Germany,6,889,33,395.44,Pass,39,Road,Route_A,448.04
+Furniture,SKU000208,509.75,658,283,144259.25,Senior,554,10,89,4,UPS,50.82,Supplier_D,India,23,514,56,76.88,Fail,36,Rail,Route_C,416.54
+Clothing,SKU000209,319.73,499,375,119898.75,Youth,112,12,126,5,UPS,59.32,Supplier_A,Germany,12,401,6,419.76,Pass,4,Air,Route_D,751.85
+Electronics,SKU000210,410.48,18,118,48436.64,Adult,196,27,194,14,UPS,28.48,Supplier_C,India,1,141,20,190.81,Fail,6,Road,Route_C,253.63
+Clothing,SKU000211,207.0,830,403,83421.0,Adult,360,25,136,10,FedEx,79.6,Supplier_A,China,17,322,6,308.53,Fail,4,Rail,Route_B,685.33
+Food,SKU000212,559.94,582,82,45915.08,Senior,386,10,98,9,UPS,71.93,Supplier_D,China,28,792,10,222.91,Fail,21,Sea,Route_C,405.33
+Food,SKU000213,599.41,107,219,131270.79,Senior,595,3,111,2,FedEx,12.18,Supplier_A,China,22,835,6,476.68,Pass,26,Sea,Route_A,585.07
+Clothing,SKU000214,709.56,412,48,34058.88,Youth,594,26,10,5,UPS,60.44,Supplier_C,Germany,16,917,59,272.36,Fail,21,Rail,Route_B,415.16
+Electronics,SKU000215,379.82,136,493,187251.26,Senior,896,10,164,9,DHL,43.77,Supplier_B,China,6,176,38,27.39,Pass,9,Sea,Route_C,250.21
+Food,SKU000216,439.25,604,419,184045.75,Senior,72,27,154,3,Local Courier,89.56,Supplier_D,USA,11,377,41,60.46,Fail,49,Rail,Route_A,394.1
+Electronics,SKU000217,100.48,365,369,37077.12,Youth,298,16,34,8,UPS,82.75,Supplier_A,China,3,830,58,44.01,Pass,10,Rail,Route_B,401.1
+Automotive,SKU000218,378.48,503,138,52230.24,Adult,386,10,102,1,UPS,89.07,Supplier_D,Germany,14,776,51,203.98,Fail,41,Air,Route_A,446.17
+Automotive,SKU000219,214.16,648,107,22915.12,Adult,567,27,85,2,DHL,56.14,Supplier_B,Germany,27,188,38,149.05,Fail,39,Rail,Route_B,322.04
+Furniture,SKU000220,652.83,697,37,24154.71,Youth,204,4,135,13,UPS,79.48,Supplier_B,India,28,207,1,221.31,Pass,2,Sea,Route_B,455.81
+Electronics,SKU000221,658.62,713,385,253568.7,Youth,241,7,195,13,UPS,92.78,Supplier_D,Germany,3,964,5,73.7,Pass,3,Rail,Route_D,326.24
+Food,SKU000222,448.87,855,234,105035.58,Youth,748,23,46,7,Local Courier,55.88,Supplier_A,India,14,177,42,191.31,Fail,38,Rail,Route_A,359.79
+Electronics,SKU000223,325.42,629,317,103158.14,Youth,425,23,76,7,Local Courier,42.31,Supplier_C,USA,22,457,29,285.62,Pass,36,Road,Route_A,483.84
+Automotive,SKU000224,724.71,449,372,269592.12,Youth,645,12,18,14,FedEx,26.81,Supplier_B,USA,17,638,43,76.42,Fail,41,Road,Route_B,161.16
+Food,SKU000225,130.28,10,495,64488.6,Adult,678,23,47,6,UPS,15.01,Supplier_C,India,24,584,43,126.73,Pass,8,Road,Route_A,302.32
+Automotive,SKU000226,434.65,945,19,8258.35,Adult,498,13,129,2,DHL,69.5,Supplier_D,Brazil,16,433,53,217.7,Fail,28,Road,Route_D,515.74
+Clothing,SKU000227,980.63,816,17,16670.71,Senior,820,1,62,1,UPS,24.59,Supplier_A,Germany,29,387,15,208.09,Pass,42,Rail,Route_B,502.43
+Automotive,SKU000228,260.74,504,25,6518.5,Adult,335,9,108,3,FedEx,74.48,Supplier_A,Brazil,19,659,2,354.69,Pass,44,Road,Route_C,657.44
+Clothing,SKU000229,23.23,735,430,9988.9,Adult,517,12,185,8,Local Courier,41.84,Supplier_C,India,20,825,49,405.7,Pass,17,Sea,Route_A,719.05
+Furniture,SKU000230,805.78,850,335,269936.3,Senior,693,14,64,8,UPS,27.0,Supplier_C,India,27,572,52,472.42,Pass,30,Road,Route_D,521.84
+Food,SKU000231,18.28,481,235,4295.8,Youth,503,15,48,9,Local Courier,83.98,Supplier_D,USA,26,314,37,424.32,Fail,44,Sea,Route_C,626.54
+Furniture,SKU000232,680.7,582,209,142266.3,Youth,894,28,134,13,FedEx,6.39,Supplier_A,Germany,21,576,26,119.48,Fail,41,Air,Route_A,342.71
+Furniture,SKU000233,636.07,824,426,270965.82,Youth,954,2,94,14,Local Courier,34.16,Supplier_B,India,11,207,16,219.19,Pass,25,Sea,Route_B,470.06
+Electronics,SKU000234,388.97,238,346,134583.62,Senior,677,3,61,1,FedEx,47.82,Supplier_A,India,21,378,46,480.08,Pass,26,Rail,Route_C,662.92
+Food,SKU000235,271.99,868,487,132459.13,Youth,539,8,1,5,UPS,78.8,Supplier_B,Brazil,21,608,35,414.39,Pass,4,Rail,Route_D,637.03
+Automotive,SKU000236,859.54,454,176,151279.04,Youth,229,18,2,8,UPS,35.69,Supplier_A,Brazil,6,688,27,451.0,Fail,11,Road,Route_A,754.24
+Automotive,SKU000237,750.7,780,480,360336.0,Youth,802,20,187,5,UPS,69.05,Supplier_B,Germany,28,304,53,22.74,Pass,21,Sea,Route_C,236.88
+Furniture,SKU000238,766.71,441,114,87404.94,Senior,514,16,197,5,DHL,72.09,Supplier_B,Germany,25,68,29,168.3,Pass,18,Road,Route_B,288.86
+Furniture,SKU000239,710.32,621,427,303306.64,Adult,694,28,197,11,DHL,59.99,Supplier_C,Brazil,12,562,4,293.35,Fail,48,Sea,Route_D,615.18
+Clothing,SKU000240,940.53,887,14,13167.42,Senior,74,21,172,5,UPS,10.07,Supplier_A,Germany,25,182,10,238.29,Fail,18,Air,Route_D,454.05
+Electronics,SKU000241,812.16,92,193,156746.88,Adult,653,18,148,2,Local Courier,22.04,Supplier_A,Germany,11,207,12,358.47,Fail,19,Sea,Route_B,522.51
+Electronics,SKU000242,540.58,741,184,99466.72,Adult,803,22,26,11,Local Courier,95.59,Supplier_D,Germany,22,660,8,443.18,Pass,39,Sea,Route_B,718.27
+Automotive,SKU000243,916.52,954,340,311616.8,Senior,951,16,155,5,UPS,88.69,Supplier_D,USA,3,179,20,443.8,Pass,41,Air,Route_C,733.61
+Food,SKU000244,607.01,379,313,189994.13,Senior,308,23,12,1,DHL,49.18,Supplier_D,China,29,915,46,426.75,Pass,33,Sea,Route_C,504.02
+Food,SKU000245,218.69,782,290,63420.1,Youth,83,3,37,14,DHL,50.12,Supplier_D,India,24,919,40,46.51,Pass,45,Rail,Route_D,379.92
+Automotive,SKU000246,227.51,12,56,12740.56,Youth,793,22,4,2,Local Courier,17.32,Supplier_B,China,23,11,28,143.1,Fail,31,Sea,Route_A,273.46
+Food,SKU000247,483.71,445,266,128666.86,Senior,144,1,57,7,FedEx,53.02,Supplier_A,China,9,790,13,89.16,Pass,47,Sea,Route_C,333.14
+Automotive,SKU000248,991.86,848,401,397735.86,Youth,39,20,82,13,Local Courier,86.91,Supplier_A,India,12,38,19,170.66,Fail,6,Air,Route_C,423.6
+Automotive,SKU000249,801.72,876,400,320688.0,Youth,228,6,77,9,Local Courier,36.18,Supplier_B,India,28,551,8,237.92,Pass,12,Rail,Route_C,505.21
+Furniture,SKU000250,149.81,236,422,63219.82,Adult,737,16,150,13,FedEx,86.2,Supplier_D,USA,6,206,32,99.35,Pass,9,Road,Route_D,443.29
+Food,SKU000251,96.15,344,177,17018.55,Senior,936,21,84,7,UPS,74.3,Supplier_B,India,13,557,42,295.15,Fail,48,Rail,Route_D,477.37
+Clothing,SKU000252,752.76,327,438,329708.88,Adult,730,13,23,14,Local Courier,30.21,Supplier_D,Germany,26,111,59,286.08,Pass,38,Air,Route_A,384.15
+Electronics,SKU000253,774.79,285,189,146435.31,Senior,12,18,94,2,DHL,19.68,Supplier_C,Brazil,21,624,55,253.89,Pass,39,Road,Route_D,408.27
+Food,SKU000254,673.33,925,180,121199.4,Youth,824,20,137,6,UPS,53.44,Supplier_A,India,3,843,34,260.61,Fail,8,Rail,Route_C,338.62
+Food,SKU000255,471.03,320,237,111634.11,Senior,231,10,190,3,UPS,15.6,Supplier_C,Germany,17,481,32,311.99,Fail,28,Air,Route_A,419.09
+Furniture,SKU000256,836.72,821,56,46856.32,Youth,944,3,115,11,Local Courier,41.8,Supplier_A,Brazil,19,450,40,51.76,Pass,38,Rail,Route_C,109.12
+Automotive,SKU000257,615.35,370,147,90456.45,Adult,217,17,43,4,FedEx,23.27,Supplier_A,India,26,288,17,161.91,Pass,35,Road,Route_D,374.87
+Food,SKU000258,990.21,896,186,184179.06,Adult,209,16,40,1,UPS,31.42,Supplier_D,China,4,934,44,88.28,Pass,8,Road,Route_D,220.52
+Clothing,SKU000259,713.03,578,287,204639.61,Adult,919,22,73,10,Local Courier,19.29,Supplier_D,China,19,835,24,484.68,Pass,2,Sea,Route_C,643.52
+Clothing,SKU000260,65.05,982,271,17628.55,Senior,433,20,140,7,Local Courier,48.93,Supplier_C,USA,22,601,2,435.18,Fail,2,Sea,Route_A,566.45
+Food,SKU000261,435.66,293,433,188640.78,Youth,142,26,110,4,UPS,83.14,Supplier_B,USA,21,984,57,103.2,Fail,4,Sea,Route_A,337.23
+Food,SKU000262,54.8,738,364,19947.2,Adult,871,23,192,3,Local Courier,74.64,Supplier_B,China,25,180,49,336.16,Fail,10,Air,Route_D,690.95
+Automotive,SKU000263,113.41,196,237,26878.17,Youth,570,16,2,1,Local Courier,12.19,Supplier_D,Germany,11,988,44,193.54,Fail,38,Sea,Route_A,242.46
+Electronics,SKU000264,572.29,614,447,255813.63,Senior,697,21,184,2,UPS,58.32,Supplier_C,India,25,588,1,138.2,Pass,21,Rail,Route_A,329.35
+Electronics,SKU000265,617.83,21,321,198323.43,Adult,610,13,8,14,UPS,18.1,Supplier_A,USA,22,602,13,350.61,Pass,37,Air,Route_D,639.06
+Automotive,SKU000266,487.31,794,262,127675.22,Youth,752,21,163,12,FedEx,58.74,Supplier_A,China,17,407,25,107.68,Fail,25,Road,Route_A,216.9
+Electronics,SKU000267,318.68,248,390,124285.2,Adult,461,13,135,12,UPS,20.32,Supplier_C,Germany,11,751,44,335.08,Pass,16,Road,Route_C,647.03
+Automotive,SKU000268,239.17,380,163,38984.71,Youth,326,11,50,1,UPS,43.3,Supplier_D,India,13,966,58,420.15,Fail,13,Air,Route_D,709.7
+Food,SKU000269,224.79,428,324,72831.96,Adult,283,13,194,3,FedEx,57.85,Supplier_D,Germany,9,487,45,33.99,Fail,7,Road,Route_D,364.94
+Clothing,SKU000270,469.97,229,103,48406.91,Adult,881,5,117,13,UPS,65.36,Supplier_D,China,11,382,45,322.31,Pass,4,Sea,Route_B,514.6
+Clothing,SKU000271,943.74,145,494,466207.56,Senior,423,26,96,9,DHL,15.22,Supplier_B,India,6,624,56,388.7,Pass,2,Sea,Route_C,559.06
+Automotive,SKU000272,715.72,415,96,68709.12,Adult,503,6,35,6,DHL,96.75,Supplier_D,Germany,13,763,42,209.67,Pass,8,Rail,Route_D,527.65
+Clothing,SKU000273,662.91,82,225,149154.75,Youth,174,5,47,4,Local Courier,45.94,Supplier_C,USA,28,994,45,166.16,Fail,47,Road,Route_A,279.55
+Electronics,SKU000274,799.24,24,490,391627.6,Adult,354,20,48,2,FedEx,12.99,Supplier_C,Germany,11,597,21,208.69,Fail,44,Road,Route_C,260.75
+Furniture,SKU000275,271.87,330,382,103854.34,Youth,754,18,187,10,Local Courier,87.5,Supplier_B,USA,12,491,47,464.7,Pass,47,Sea,Route_D,683.89
+Furniture,SKU000276,370.47,590,388,143742.36,Senior,71,7,191,7,FedEx,97.51,Supplier_C,India,12,141,43,281.22,Pass,16,Rail,Route_D,468.55
+Food,SKU000277,819.13,612,325,266217.25,Adult,662,16,14,10,UPS,13.54,Supplier_A,India,28,381,37,112.76,Pass,2,Road,Route_D,150.96
+Furniture,SKU000278,696.87,310,436,303835.32,Youth,659,25,70,4,FedEx,20.33,Supplier_B,China,5,950,36,294.56,Fail,44,Road,Route_C,558.47
+Food,SKU000279,804.82,366,427,343658.14,Youth,742,19,147,6,FedEx,65.94,Supplier_D,USA,20,9,32,144.72,Fail,49,Sea,Route_A,477.62
+Food,SKU000280,164.75,801,126,20758.5,Youth,809,9,106,7,Local Courier,55.84,Supplier_C,China,3,441,21,59.37,Pass,30,Road,Route_C,135.34
+Electronics,SKU000281,473.0,863,322,152306.0,Adult,422,21,159,11,Local Courier,46.26,Supplier_A,Germany,23,341,4,234.29,Pass,25,Road,Route_B,469.99
+Food,SKU000282,261.05,180,209,54559.45,Adult,710,2,106,8,Local Courier,89.54,Supplier_D,Germany,26,971,40,496.14,Fail,42,Road,Route_A,680.96
+Clothing,SKU000283,143.73,315,195,28027.35,Adult,29,20,166,12,DHL,69.27,Supplier_D,Brazil,10,444,42,305.24,Fail,32,Air,Route_D,559.42
+Electronics,SKU000284,749.61,467,42,31483.62,Adult,362,27,41,2,Local Courier,28.85,Supplier_B,USA,2,12,40,332.2,Pass,11,Sea,Route_A,432.63
+Furniture,SKU000285,626.5,635,226,141589.0,Adult,922,2,159,9,FedEx,84.99,Supplier_B,Brazil,15,524,37,251.7,Fail,19,Air,Route_C,572.15
+Clothing,SKU000286,505.28,127,394,199080.32,Adult,331,22,198,4,DHL,56.94,Supplier_D,Brazil,4,440,25,423.11,Fail,32,Air,Route_D,527.02
+Furniture,SKU000287,618.34,964,294,181791.96,Youth,103,19,198,12,Local Courier,33.1,Supplier_A,Brazil,23,142,7,20.53,Fail,31,Road,Route_D,142.5
+Food,SKU000288,925.01,854,310,286753.1,Senior,205,15,43,1,DHL,92.25,Supplier_C,Germany,17,476,19,331.9,Fail,22,Rail,Route_D,464.15
+Electronics,SKU000289,895.46,606,212,189837.52,Adult,961,13,69,12,UPS,58.75,Supplier_A,USA,20,940,23,266.94,Fail,10,Road,Route_C,360.36
+Furniture,SKU000290,977.03,192,459,448456.77,Senior,57,21,111,1,DHL,55.53,Supplier_B,Brazil,20,326,8,439.34,Pass,47,Road,Route_A,793.58
+Food,SKU000291,636.07,72,163,103679.41,Senior,771,19,19,6,UPS,68.33,Supplier_A,Germany,13,909,57,77.39,Fail,27,Rail,Route_C,321.79
+Clothing,SKU000292,620.93,751,342,212358.06,Senior,25,23,43,13,Local Courier,27.09,Supplier_A,India,24,211,48,128.5,Pass,11,Road,Route_C,325.39
+Furniture,SKU000293,76.03,274,267,20300.01,Adult,941,20,113,10,Local Courier,65.59,Supplier_A,Germany,8,328,59,413.63,Fail,46,Rail,Route_C,501.28
+Food,SKU000294,644.56,938,317,204325.52,Senior,628,5,46,5,Local Courier,99.67,Supplier_D,USA,13,601,54,356.21,Fail,3,Road,Route_D,689.31
+Automotive,SKU000295,758.69,790,366,277680.54,Adult,539,11,111,9,FedEx,34.19,Supplier_A,Brazil,19,865,36,197.61,Fail,13,Road,Route_B,401.44
+Electronics,SKU000296,504.31,946,451,227443.81,Adult,617,27,47,5,Local Courier,47.92,Supplier_B,India,26,422,23,190.27,Pass,41,Road,Route_B,364.39
+Automotive,SKU000297,144.0,305,497,71568.0,Adult,986,20,161,1,Local Courier,19.39,Supplier_A,India,2,516,17,249.16,Fail,42,Sea,Route_B,453.07
+Automotive,SKU000298,222.77,919,71,15816.67,Senior,291,18,123,11,UPS,61.55,Supplier_D,USA,18,156,29,438.52,Fail,34,Road,Route_C,677.39
+Electronics,SKU000299,438.44,643,260,113994.4,Adult,669,22,66,12,Local Courier,63.37,Supplier_B,India,18,90,53,271.36,Pass,6,Air,Route_A,437.28
+Furniture,SKU000300,329.87,100,346,114135.02,Adult,606,5,30,9,FedEx,97.24,Supplier_A,China,5,524,54,105.03,Fail,26,Road,Route_A,421.67
+Clothing,SKU000301,875.14,691,332,290546.48,Senior,884,12,182,2,UPS,82.37,Supplier_C,Germany,18,748,38,154.56,Pass,32,Rail,Route_C,285.26
+Automotive,SKU000302,204.92,983,11,2254.12,Adult,449,12,127,6,FedEx,83.5,Supplier_A,USA,21,567,59,302.24,Fail,30,Sea,Route_C,498.14
+Automotive,SKU000303,609.04,726,220,133988.8,Youth,553,21,187,10,UPS,6.36,Supplier_C,China,15,967,29,249.6,Pass,46,Road,Route_C,272.06
+Automotive,SKU000304,744.87,348,29,21601.23,Senior,66,8,8,7,FedEx,41.74,Supplier_D,India,19,597,3,44.55,Pass,7,Road,Route_D,211.65
+Clothing,SKU000305,570.36,424,496,282898.56,Adult,407,17,172,1,FedEx,24.17,Supplier_C,USA,25,306,12,143.89,Pass,16,Rail,Route_B,210.99
+Automotive,SKU000306,759.19,426,334,253569.46,Youth,529,13,43,14,Local Courier,28.36,Supplier_B,Germany,28,319,57,191.91,Fail,26,Rail,Route_C,517.23
+Clothing,SKU000307,419.54,322,480,201379.2,Adult,903,6,24,7,FedEx,7.28,Supplier_A,Brazil,5,537,20,180.98,Fail,17,Road,Route_B,249.61
+Clothing,SKU000308,680.77,110,301,204911.77,Youth,438,11,147,3,UPS,50.13,Supplier_A,China,14,14,54,462.77,Pass,43,Rail,Route_A,543.99
+Clothing,SKU000309,634.41,75,427,270893.07,Senior,731,28,188,11,DHL,97.93,Supplier_C,India,27,692,49,106.83,Pass,25,Road,Route_B,446.52
+Food,SKU000310,655.75,418,168,110166.0,Youth,557,8,183,7,FedEx,57.12,Supplier_A,China,8,85,25,213.31,Pass,0,Sea,Route_C,431.12
+Furniture,SKU000311,309.8,657,343,106261.4,Senior,462,1,149,9,UPS,50.96,Supplier_C,Germany,13,940,18,220.83,Fail,46,Rail,Route_C,385.56
+Automotive,SKU000312,361.28,108,50,18064.0,Youth,798,21,90,8,Local Courier,9.11,Supplier_A,Brazil,17,343,20,355.68,Pass,27,Air,Route_D,470.65
+Automotive,SKU000313,518.57,549,25,12964.25,Adult,940,11,142,2,Local Courier,35.31,Supplier_C,Brazil,3,225,24,219.45,Pass,17,Rail,Route_A,528.08
+Automotive,SKU000314,368.03,944,344,126602.32,Adult,490,2,89,2,DHL,54.53,Supplier_C,Germany,25,528,54,450.36,Pass,8,Air,Route_B,571.82
+Electronics,SKU000315,188.98,892,418,78993.64,Youth,645,21,122,6,Local Courier,22.21,Supplier_A,Germany,7,287,42,399.53,Fail,29,Air,Route_D,543.31
+Electronics,SKU000316,583.19,620,88,51320.72,Youth,153,4,16,3,DHL,43.03,Supplier_D,Brazil,23,261,20,409.7,Pass,17,Road,Route_B,466.75
+Furniture,SKU000317,817.92,495,260,212659.2,Senior,365,9,117,11,UPS,99.71,Supplier_A,Brazil,10,909,36,365.68,Fail,12,Rail,Route_A,558.68
+Automotive,SKU000318,246.68,150,73,18007.64,Youth,205,26,179,5,UPS,77.2,Supplier_C,USA,18,788,44,170.05,Pass,16,Air,Route_B,376.35
+Clothing,SKU000319,965.56,98,122,117798.32,Adult,586,22,84,5,UPS,59.63,Supplier_B,Germany,28,467,47,119.27,Fail,15,Rail,Route_D,335.19
+Electronics,SKU000320,826.96,466,15,12404.4,Adult,611,7,30,3,DHL,76.37,Supplier_A,Germany,8,722,28,450.56,Fail,18,Sea,Route_A,782.31
+Clothing,SKU000321,309.44,214,461,142651.84,Adult,284,25,183,1,FedEx,87.77,Supplier_D,Germany,26,383,51,396.84,Fail,33,Rail,Route_C,573.98
+Furniture,SKU000322,185.36,327,189,35033.04,Senior,787,16,59,7,DHL,18.04,Supplier_A,USA,29,191,8,477.15,Fail,3,Road,Route_C,600.55
+Food,SKU000323,641.97,86,237,152146.89,Youth,122,11,42,5,DHL,10.1,Supplier_B,India,5,699,17,364.38,Pass,47,Air,Route_D,522.37
+Automotive,SKU000324,831.27,316,372,309232.44,Senior,94,17,124,8,Local Courier,93.72,Supplier_C,China,18,502,14,213.07,Fail,14,Road,Route_B,452.74
+Automotive,SKU000325,356.3,360,50,17815.0,Adult,983,8,96,13,Local Courier,64.98,Supplier_D,India,17,781,1,149.87,Fail,14,Rail,Route_B,297.0
+Automotive,SKU000326,350.65,920,98,34363.7,Adult,13,8,91,6,FedEx,20.91,Supplier_A,Brazil,14,601,56,242.04,Fail,28,Rail,Route_A,282.6
+Electronics,SKU000327,416.6,938,22,9165.2,Youth,847,26,130,4,DHL,23.59,Supplier_C,China,6,593,39,413.72,Pass,4,Air,Route_D,635.45
+Electronics,SKU000328,11.63,833,307,3570.41,Youth,874,4,86,6,FedEx,10.2,Supplier_B,Brazil,6,251,46,118.04,Pass,17,Road,Route_A,259.66
+Furniture,SKU000329,239.52,58,1,239.52,Youth,283,10,105,7,Local Courier,16.32,Supplier_D,China,23,882,42,265.95,Fail,48,Air,Route_D,393.43
+Electronics,SKU000330,804.38,78,461,370819.18,Adult,918,22,30,10,FedEx,75.21,Supplier_B,India,3,71,56,349.53,Fail,41,Road,Route_D,671.11
+Automotive,SKU000331,286.65,916,193,55323.45,Adult,845,9,175,12,FedEx,89.22,Supplier_C,Germany,6,128,20,211.35,Fail,26,Sea,Route_D,560.82
+Electronics,SKU000332,314.74,950,241,75852.34,Senior,573,29,22,11,Local Courier,18.02,Supplier_B,Brazil,19,425,42,278.04,Fail,0,Road,Route_B,359.69
+Furniture,SKU000333,69.62,567,247,17196.14,Senior,914,25,172,2,UPS,99.41,Supplier_B,Brazil,1,820,21,171.02,Pass,5,Air,Route_A,475.9
+Clothing,SKU000334,955.89,847,219,209339.91,Youth,611,10,192,11,DHL,75.1,Supplier_A,Germany,23,391,44,86.72,Pass,6,Rail,Route_C,299.44
+Furniture,SKU000335,879.63,1,493,433657.59,Adult,433,29,81,5,Local Courier,42.37,Supplier_B,USA,20,129,54,281.39,Pass,5,Road,Route_B,380.13
+Food,SKU000336,228.3,26,97,22145.1,Adult,96,15,36,13,UPS,8.78,Supplier_D,Germany,25,69,2,151.51,Pass,32,Rail,Route_C,447.43
+Automotive,SKU000337,624.04,545,208,129800.32,Youth,168,9,151,7,UPS,78.65,Supplier_B,China,11,903,41,184.44,Pass,13,Rail,Route_D,455.11
+Food,SKU000338,927.05,208,10,9270.5,Youth,73,19,191,10,UPS,19.11,Supplier_D,India,24,720,41,306.3,Fail,14,Sea,Route_C,571.58
+Food,SKU000339,715.54,113,320,228972.8,Senior,12,15,89,7,Local Courier,49.56,Supplier_B,China,1,715,10,404.45,Pass,36,Rail,Route_C,516.26
+Electronics,SKU000340,96.2,727,41,3944.2,Youth,824,2,96,9,Local Courier,12.66,Supplier_B,USA,4,337,17,90.64,Pass,49,Rail,Route_B,199.71
+Clothing,SKU000341,213.74,876,203,43389.22,Youth,273,10,101,13,FedEx,27.82,Supplier_A,USA,14,433,29,233.01,Pass,3,Sea,Route_C,352.72
+Furniture,SKU000342,740.55,782,376,278446.8,Youth,246,19,90,4,FedEx,60.0,Supplier_A,China,26,686,28,46.17,Pass,17,Rail,Route_A,207.24
+Electronics,SKU000343,198.43,695,481,95444.83,Senior,642,11,49,7,FedEx,91.41,Supplier_C,India,4,885,54,293.1,Pass,45,Sea,Route_D,615.54
+Clothing,SKU000344,807.05,199,189,152532.45,Youth,486,28,134,4,Local Courier,75.76,Supplier_C,USA,14,811,26,234.06,Fail,13,Road,Route_A,325.63
+Clothing,SKU000345,751.12,458,301,226087.12,Adult,397,12,30,1,Local Courier,41.15,Supplier_B,India,1,781,14,70.94,Fail,33,Rail,Route_B,276.18
+Automotive,SKU000346,515.86,790,304,156821.44,Youth,253,16,124,2,Local Courier,5.09,Supplier_D,Germany,14,899,55,38.85,Fail,39,Sea,Route_D,337.35
+Automotive,SKU000347,975.66,191,272,265379.52,Adult,17,12,180,11,FedEx,34.39,Supplier_B,Brazil,19,71,32,469.63,Fail,18,Sea,Route_D,663.57
+Furniture,SKU000348,870.95,377,107,93191.65,Youth,534,21,37,9,UPS,13.01,Supplier_C,Brazil,6,529,26,190.92,Pass,7,Air,Route_A,411.24
+Clothing,SKU000349,564.15,651,328,185041.2,Adult,363,23,34,9,FedEx,93.22,Supplier_B,USA,17,963,31,374.6,Pass,0,Rail,Route_C,566.64
+Clothing,SKU000350,604.58,196,397,240018.26,Senior,641,12,81,10,FedEx,72.21,Supplier_B,Brazil,19,267,57,361.65,Pass,11,Air,Route_B,704.38
+Food,SKU000351,533.37,476,139,74138.43,Adult,459,29,14,6,FedEx,17.96,Supplier_A,Brazil,12,306,30,369.45,Pass,19,Rail,Route_C,633.22
+Food,SKU000352,507.35,841,129,65448.15,Senior,445,26,134,1,UPS,73.85,Supplier_B,Germany,10,120,8,421.48,Pass,5,Air,Route_A,755.45
+Food,SKU000353,244.24,351,472,115281.28,Adult,282,10,110,9,Local Courier,50.16,Supplier_B,China,26,25,11,395.84,Pass,33,Air,Route_D,673.54
+Automotive,SKU000354,430.7,257,343,147730.1,Adult,686,1,84,3,UPS,16.21,Supplier_B,Brazil,22,402,46,41.67,Fail,23,Rail,Route_A,194.87
+Clothing,SKU000355,885.96,217,309,273761.64,Youth,942,13,40,9,Local Courier,14.45,Supplier_B,Germany,18,741,30,387.97,Pass,22,Road,Route_B,692.64
+Electronics,SKU000356,178.06,111,140,24928.4,Youth,409,22,13,3,DHL,92.84,Supplier_C,China,8,891,58,46.99,Fail,11,Sea,Route_C,290.66
+Automotive,SKU000357,746.0,902,82,61172.0,Adult,985,24,16,7,Local Courier,40.81,Supplier_B,India,9,544,15,309.54,Pass,12,Air,Route_C,383.47
+Food,SKU000358,900.26,415,333,299786.58,Senior,254,15,85,6,DHL,30.8,Supplier_D,Germany,12,26,37,171.78,Pass,28,Air,Route_D,457.62
+Automotive,SKU000359,260.01,254,497,129224.97,Senior,820,10,153,12,Local Courier,98.54,Supplier_B,Brazil,16,353,28,120.37,Pass,11,Air,Route_B,266.71
+Automotive,SKU000360,638.21,614,284,181251.64,Adult,364,16,58,14,UPS,83.81,Supplier_B,India,21,545,7,84.17,Fail,40,Rail,Route_A,449.24
+Automotive,SKU000361,930.11,594,74,68828.14,Adult,306,10,140,6,Local Courier,8.08,Supplier_C,China,16,804,25,133.08,Pass,11,Sea,Route_D,241.15
+Electronics,SKU000362,632.58,225,9,5693.22,Youth,973,4,93,9,UPS,87.61,Supplier_A,China,15,28,42,106.72,Fail,11,Rail,Route_A,479.16
+Furniture,SKU000363,296.35,855,1,296.35,Senior,685,10,167,10,DHL,20.96,Supplier_B,India,17,59,9,190.3,Fail,6,Road,Route_B,337.26
+Furniture,SKU000364,934.64,810,232,216836.48,Adult,950,24,177,12,FedEx,67.83,Supplier_D,USA,15,461,15,38.43,Pass,3,Rail,Route_D,223.05
+Electronics,SKU000365,302.0,753,414,125028.0,Senior,635,17,76,7,DHL,96.84,Supplier_D,India,12,415,58,354.64,Pass,19,Road,Route_C,485.61
+Furniture,SKU000366,972.13,413,165,160401.45,Youth,401,14,62,4,Local Courier,43.16,Supplier_D,India,19,365,44,261.32,Pass,43,Air,Route_D,557.92
+Automotive,SKU000367,382.09,230,194,74125.46,Youth,889,10,10,6,UPS,37.59,Supplier_D,Germany,21,392,1,494.3,Fail,48,Road,Route_B,682.61
+Food,SKU000368,192.46,444,213,40993.98,Adult,170,19,50,1,DHL,12.53,Supplier_B,USA,29,555,49,42.59,Fail,43,Sea,Route_C,70.76
+Food,SKU000369,888.55,915,385,342091.75,Adult,693,25,156,5,Local Courier,79.59,Supplier_A,China,15,710,57,253.96,Pass,18,Rail,Route_A,617.71
+Electronics,SKU000370,998.81,638,387,386539.47,Youth,997,13,55,4,Local Courier,82.96,Supplier_D,Brazil,2,981,56,208.29,Pass,47,Road,Route_B,431.04
+Furniture,SKU000371,341.53,210,461,157445.33,Senior,117,10,42,11,Local Courier,37.98,Supplier_A,USA,27,943,2,401.21,Pass,35,Road,Route_A,630.5
+Food,SKU000372,221.01,423,466,102990.66,Youth,387,6,153,5,FedEx,32.31,Supplier_D,India,24,285,9,278.35,Fail,23,Sea,Route_A,475.32
+Furniture,SKU000373,520.02,610,57,29641.14,Senior,208,1,79,12,DHL,68.46,Supplier_C,India,24,700,35,84.0,Fail,26,Road,Route_A,409.5
+Furniture,SKU000374,811.88,826,321,260613.48,Adult,102,28,86,2,Local Courier,22.81,Supplier_B,Germany,28,530,59,380.29,Pass,48,Air,Route_B,481.54
+Food,SKU000375,869.3,37,310,269483.0,Senior,510,9,179,3,FedEx,92.95,Supplier_A,India,4,167,20,336.8,Fail,24,Rail,Route_D,552.49
+Food,SKU000376,169.03,462,206,34820.18,Youth,0,7,185,12,FedEx,70.34,Supplier_A,India,18,810,38,151.27,Fail,11,Road,Route_B,445.19
+Electronics,SKU000377,781.57,478,463,361866.91,Senior,251,27,119,2,FedEx,59.77,Supplier_B,Brazil,26,179,34,492.0,Fail,14,Sea,Route_B,631.83
+Furniture,SKU000378,845.37,578,498,420994.26,Youth,331,29,176,1,UPS,34.42,Supplier_A,China,4,138,39,470.16,Fail,16,Rail,Route_B,710.95
+Food,SKU000379,762.72,151,480,366105.6,Senior,482,3,68,9,DHL,71.88,Supplier_D,Germany,24,620,25,124.38,Fail,12,Rail,Route_B,312.6
+Electronics,SKU000380,846.42,769,155,131195.1,Youth,588,20,66,4,Local Courier,66.23,Supplier_C,Germany,26,534,47,107.77,Pass,2,Road,Route_D,251.4
+Electronics,SKU000381,451.86,692,216,97601.76,Youth,267,13,120,10,DHL,91.43,Supplier_A,Brazil,3,259,56,428.86,Pass,25,Road,Route_B,545.54
+Furniture,SKU000382,890.11,236,184,163780.24,Senior,65,6,41,4,DHL,56.95,Supplier_B,China,16,921,12,362.94,Pass,38,Air,Route_A,558.83
+Food,SKU000383,869.03,600,381,331100.43,Senior,763,17,93,8,DHL,33.89,Supplier_A,India,1,790,50,318.13,Pass,4,Road,Route_B,449.54
+Clothing,SKU000384,642.57,634,373,239678.61,Adult,86,1,16,6,FedEx,87.29,Supplier_C,China,28,514,30,259.61,Pass,40,Rail,Route_C,442.9
+Furniture,SKU000385,911.56,861,92,83863.52,Adult,492,27,154,7,FedEx,87.46,Supplier_C,Brazil,27,550,5,417.53,Pass,27,Sea,Route_A,696.55
+Automotive,SKU000386,836.62,178,154,128839.48,Senior,771,3,64,13,Local Courier,53.16,Supplier_C,USA,6,442,11,294.64,Pass,32,Air,Route_C,628.18
+Furniture,SKU000387,974.69,704,46,44835.74,Senior,610,3,159,12,UPS,7.06,Supplier_A,USA,11,486,20,64.05,Pass,1,Sea,Route_B,278.59
+Automotive,SKU000388,704.48,414,448,315607.04,Adult,113,12,164,6,DHL,83.38,Supplier_A,USA,3,970,5,432.0,Fail,25,Air,Route_A,659.83
+Furniture,SKU000389,665.61,655,230,153090.3,Youth,655,5,3,4,UPS,34.16,Supplier_C,Brazil,24,208,55,47.41,Pass,20,Sea,Route_B,191.06
+Furniture,SKU000390,739.46,455,90,66551.4,Youth,628,7,64,6,DHL,28.24,Supplier_D,Germany,22,959,21,222.22,Fail,19,Rail,Route_B,503.72
+Clothing,SKU000391,609.7,393,498,303630.6,Youth,501,16,36,4,DHL,37.53,Supplier_B,Brazil,22,839,23,282.31,Pass,39,Air,Route_D,356.33
+Electronics,SKU000392,530.19,248,432,229042.08,Senior,602,24,90,13,UPS,59.41,Supplier_A,Germany,28,220,8,413.36,Pass,28,Air,Route_B,577.52
+Electronics,SKU000393,213.82,884,164,35066.48,Senior,128,23,74,10,Local Courier,31.96,Supplier_A,Brazil,3,6,58,353.05,Fail,1,Sea,Route_B,483.7
+Food,SKU000394,663.78,576,2,1327.56,Youth,208,27,129,5,Local Courier,10.34,Supplier_A,USA,15,771,46,378.81,Pass,10,Rail,Route_B,645.9
+Furniture,SKU000395,625.01,535,301,188128.01,Senior,976,19,182,9,FedEx,91.91,Supplier_C,USA,15,730,51,121.62,Fail,42,Air,Route_C,265.36
+Furniture,SKU000396,173.77,38,75,13032.75,Senior,715,7,49,10,DHL,32.76,Supplier_A,China,9,895,7,161.51,Fail,3,Rail,Route_B,307.09
+Food,SKU000397,687.14,438,288,197896.32,Youth,591,26,83,1,DHL,69.3,Supplier_D,Germany,22,728,43,164.76,Pass,36,Air,Route_D,298.67
+Clothing,SKU000398,175.18,533,292,51152.56,Adult,20,4,128,12,UPS,27.5,Supplier_C,Brazil,22,602,21,99.17,Pass,15,Rail,Route_C,172.81
+Furniture,SKU000399,149.19,864,479,71462.01,Senior,953,7,186,3,Local Courier,99.2,Supplier_B,Germany,9,211,59,98.54,Pass,17,Rail,Route_D,408.36
+Clothing,SKU000400,634.33,105,391,248023.03,Adult,170,17,69,13,FedEx,25.69,Supplier_A,USA,1,996,36,57.58,Fail,8,Sea,Route_A,259.57
+Automotive,SKU000401,13.67,334,114,1558.38,Youth,259,18,185,1,Local Courier,73.5,Supplier_C,Germany,14,899,51,143.43,Fail,41,Rail,Route_B,435.55
+Electronics,SKU000402,26.74,997,210,5615.4,Youth,707,23,97,12,Local Courier,91.7,Supplier_A,India,2,236,5,105.13,Fail,4,Road,Route_A,208.87
+Automotive,SKU000403,964.71,642,32,30870.72,Adult,696,29,30,9,FedEx,74.76,Supplier_B,Germany,14,580,25,270.43,Pass,12,Road,Route_D,417.02
+Food,SKU000404,146.36,46,471,68935.56,Adult,351,18,77,14,DHL,31.74,Supplier_B,China,12,330,56,53.63,Pass,24,Sea,Route_A,111.79
+Clothing,SKU000405,505.03,312,255,128782.65,Adult,407,21,198,11,Local Courier,39.35,Supplier_B,USA,10,716,49,276.7,Fail,1,Road,Route_C,614.96
+Automotive,SKU000406,911.11,698,146,133022.06,Adult,625,11,125,12,FedEx,18.71,Supplier_D,China,25,879,9,64.91,Pass,19,Rail,Route_A,98.45
+Clothing,SKU000407,667.7,26,331,221008.7,Adult,82,18,170,13,UPS,77.42,Supplier_D,USA,1,979,37,89.06,Pass,32,Road,Route_D,178.98
+Automotive,SKU000408,815.01,964,26,21190.26,Youth,281,5,22,13,Local Courier,21.9,Supplier_A,Germany,23,865,43,188.83,Fail,49,Air,Route_B,348.38
+Clothing,SKU000409,912.61,368,205,187085.05,Adult,557,18,166,10,Local Courier,99.59,Supplier_B,Germany,9,72,28,250.49,Fail,16,Road,Route_B,500.99
+Food,SKU000410,253.36,98,70,17735.2,Adult,277,19,151,7,Local Courier,84.01,Supplier_B,USA,13,725,41,242.34,Fail,8,Road,Route_D,477.53
+Furniture,SKU000411,412.27,631,269,110900.63,Senior,837,23,176,1,UPS,93.69,Supplier_C,China,7,329,52,467.65,Fail,4,Road,Route_C,607.66
+Clothing,SKU000412,296.54,523,452,134036.08,Youth,296,2,37,13,Local Courier,78.8,Supplier_D,Germany,22,356,11,343.24,Pass,45,Air,Route_C,610.24
+Clothing,SKU000413,638.91,944,143,91364.13,Senior,769,24,66,6,UPS,44.06,Supplier_C,China,29,195,58,132.48,Fail,24,Rail,Route_A,192.24
+Electronics,SKU000414,130.39,404,346,45114.94,Senior,361,27,198,7,Local Courier,90.41,Supplier_D,India,28,429,17,319.4,Pass,39,Sea,Route_D,458.68
+Automotive,SKU000415,223.45,392,231,51616.95,Youth,266,5,99,11,DHL,80.17,Supplier_B,USA,7,606,46,116.44,Pass,27,Rail,Route_C,440.09
+Automotive,SKU000416,507.6,532,377,191365.2,Adult,388,20,173,5,DHL,6.33,Supplier_D,Brazil,6,660,50,292.09,Pass,1,Air,Route_D,578.78
+Automotive,SKU000417,218.09,914,169,36857.21,Youth,824,19,35,12,FedEx,19.19,Supplier_A,China,22,871,13,331.16,Pass,46,Sea,Route_C,410.34
+Clothing,SKU000418,626.08,211,468,293005.44,Adult,883,12,109,10,UPS,52.68,Supplier_A,India,9,498,23,238.38,Fail,49,Air,Route_D,519.57
+Electronics,SKU000419,362.51,329,498,180529.98,Adult,304,18,7,4,FedEx,71.19,Supplier_A,India,23,528,35,66.39,Fail,25,Sea,Route_A,227.09
+Electronics,SKU000420,761.28,976,270,205545.6,Adult,397,29,20,14,UPS,60.23,Supplier_A,Brazil,18,663,46,57.89,Pass,38,Rail,Route_B,183.7
+Furniture,SKU000421,592.02,631,416,246280.32,Youth,545,20,153,4,FedEx,51.73,Supplier_B,Brazil,11,859,16,294.93,Fail,29,Road,Route_A,425.78
+Furniture,SKU000422,44.81,752,272,12188.32,Youth,689,11,17,9,FedEx,88.34,Supplier_D,Germany,20,665,2,159.37,Pass,27,Air,Route_A,281.49
+Automotive,SKU000423,245.18,225,468,114744.24,Senior,462,13,26,9,FedEx,78.71,Supplier_B,China,24,315,31,182.59,Pass,41,Rail,Route_A,434.78
+Furniture,SKU000424,524.01,24,420,220084.2,Senior,287,20,82,14,FedEx,12.78,Supplier_A,China,9,508,35,114.07,Fail,7,Rail,Route_B,410.54
+Furniture,SKU000425,675.34,798,467,315383.78,Youth,495,7,100,14,UPS,24.2,Supplier_C,India,15,415,43,72.84,Pass,36,Road,Route_A,218.22
+Clothing,SKU000426,544.27,165,410,223150.7,Senior,58,26,115,11,Local Courier,34.78,Supplier_D,China,27,648,29,317.87,Pass,36,Sea,Route_C,547.77
+Food,SKU000427,104.3,459,398,41511.4,Senior,692,7,78,8,Local Courier,51.3,Supplier_C,USA,21,906,43,320.04,Pass,18,Rail,Route_B,655.73
+Food,SKU000428,498.55,987,372,185460.6,Adult,967,9,121,3,UPS,33.61,Supplier_A,Brazil,26,658,33,139.51,Fail,48,Rail,Route_A,291.09
+Food,SKU000429,838.08,236,226,189406.08,Adult,769,15,151,13,DHL,89.13,Supplier_D,India,14,428,30,24.8,Pass,31,Sea,Route_B,379.83
+Clothing,SKU000430,304.24,679,262,79710.88,Senior,974,11,24,1,FedEx,29.4,Supplier_D,India,25,363,28,64.41,Fail,6,Road,Route_A,133.08
+Furniture,SKU000431,920.84,721,470,432794.8,Adult,465,28,24,8,FedEx,29.95,Supplier_B,Brazil,21,456,4,388.29,Pass,35,Air,Route_A,696.97
+Automotive,SKU000432,805.14,737,286,230270.04,Senior,638,8,92,7,FedEx,54.42,Supplier_C,India,14,53,50,291.56,Fail,3,Sea,Route_B,360.42
+Clothing,SKU000433,361.38,249,409,147804.42,Senior,239,28,139,8,UPS,59.96,Supplier_C,Brazil,7,366,34,457.44,Fail,18,Sea,Route_A,688.09
+Food,SKU000434,759.36,792,210,159465.6,Senior,38,23,79,11,Local Courier,21.07,Supplier_B,India,19,147,28,110.01,Pass,46,Sea,Route_A,144.14
+Furniture,SKU000435,883.99,431,339,299672.61,Adult,715,22,6,11,UPS,85.9,Supplier_D,India,29,379,30,95.17,Fail,8,Road,Route_B,473.75
+Food,SKU000436,458.23,864,202,92562.46,Senior,5,12,127,8,DHL,61.13,Supplier_C,Germany,1,235,52,333.31,Pass,39,Rail,Route_A,478.58
+Furniture,SKU000437,111.47,753,264,29428.08,Senior,462,21,54,4,FedEx,96.83,Supplier_A,Germany,28,702,55,237.06,Fail,23,Sea,Route_B,385.3
+Automotive,SKU000438,27.54,218,176,4847.04,Adult,863,15,127,1,DHL,47.05,Supplier_C,India,22,976,29,252.93,Pass,32,Rail,Route_A,535.57
+Furniture,SKU000439,726.3,120,405,294151.5,Youth,64,20,57,14,Local Courier,34.88,Supplier_B,USA,17,233,3,60.5,Pass,11,Sea,Route_A,304.03
+Clothing,SKU000440,245.11,717,217,53188.87,Senior,823,8,129,8,FedEx,73.13,Supplier_D,Brazil,12,803,13,278.29,Fail,30,Sea,Route_C,508.94
+Electronics,SKU000441,807.71,569,308,248774.68,Youth,191,27,103,12,UPS,11.94,Supplier_D,Germany,23,231,42,151.36,Fail,47,Sea,Route_D,457.5
+Food,SKU000442,955.47,656,354,338236.38,Adult,140,29,114,12,Local Courier,94.78,Supplier_C,USA,20,682,12,343.33,Pass,8,Road,Route_D,466.93
+Automotive,SKU000443,610.32,239,270,164786.4,Adult,362,22,133,13,Local Courier,24.89,Supplier_C,USA,19,99,47,38.92,Pass,6,Sea,Route_D,288.79
+Electronics,SKU000444,561.68,51,109,61223.12,Senior,288,14,81,10,Local Courier,30.28,Supplier_D,Germany,16,136,23,419.93,Fail,41,Air,Route_A,583.98
+Furniture,SKU000445,553.29,375,254,140535.66,Adult,549,21,93,9,Local Courier,24.33,Supplier_B,India,28,332,55,439.21,Pass,14,Air,Route_C,490.87
+Clothing,SKU000446,430.55,235,396,170497.8,Senior,115,3,182,9,FedEx,78.62,Supplier_A,China,16,392,25,372.92,Fail,25,Rail,Route_B,692.77
+Furniture,SKU000447,737.41,915,394,290539.54,Youth,790,9,58,11,DHL,88.76,Supplier_D,Germany,20,691,14,267.29,Pass,36,Sea,Route_B,590.7
+Clothing,SKU000448,969.13,966,104,100789.52,Adult,112,22,62,7,FedEx,45.94,Supplier_D,USA,29,643,59,158.32,Fail,19,Sea,Route_A,389.4
+Clothing,SKU000449,272.58,44,364,99219.12,Senior,442,27,177,4,UPS,88.9,Supplier_C,China,11,870,6,475.14,Pass,40,Sea,Route_C,715.2
+Furniture,SKU000450,925.41,322,357,330371.37,Adult,180,19,64,3,UPS,64.09,Supplier_B,China,20,944,43,279.24,Pass,48,Air,Route_D,570.72
+Automotive,SKU000451,75.14,627,327,24570.78,Senior,536,7,127,10,DHL,44.03,Supplier_A,USA,7,890,24,124.5,Pass,8,Rail,Route_C,458.68
+Automotive,SKU000452,809.55,934,228,184577.4,Youth,395,2,199,11,UPS,58.16,Supplier_A,Brazil,2,359,15,154.09,Pass,10,Sea,Route_C,323.42
+Electronics,SKU000453,631.04,404,29,18300.16,Senior,966,6,136,13,DHL,80.29,Supplier_B,USA,11,984,6,109.72,Pass,25,Road,Route_A,219.34
+Food,SKU000454,257.86,697,326,84062.36,Adult,624,25,165,13,Local Courier,52.47,Supplier_B,USA,25,737,1,49.45,Pass,5,Sea,Route_B,319.14
+Furniture,SKU000455,447.65,465,481,215319.65,Youth,717,27,145,7,FedEx,35.14,Supplier_A,India,5,922,53,252.18,Pass,21,Air,Route_A,382.75
+Automotive,SKU000456,409.33,117,342,139990.86,Youth,600,26,183,7,Local Courier,19.71,Supplier_A,India,17,149,46,190.97,Fail,45,Rail,Route_D,422.81
+Clothing,SKU000457,277.98,78,220,61155.6,Adult,635,10,150,14,DHL,92.93,Supplier_C,Brazil,1,901,26,261.46,Pass,26,Air,Route_D,556.4
+Food,SKU000458,185.44,155,323,59897.12,Youth,938,17,40,1,DHL,41.48,Supplier_A,India,11,697,57,430.11,Fail,9,Sea,Route_C,698.8
+Clothing,SKU000459,820.41,248,356,292065.96,Youth,804,6,65,6,FedEx,93.97,Supplier_B,USA,24,665,15,168.01,Fail,7,Road,Route_D,524.15
+Food,SKU000460,122.1,953,253,30891.3,Adult,778,12,170,2,UPS,66.93,Supplier_C,Germany,4,564,31,394.15,Pass,12,Sea,Route_A,693.56
+Clothing,SKU000461,642.98,699,152,97732.96,Adult,229,15,3,11,UPS,48.36,Supplier_B,Germany,24,831,11,312.65,Pass,44,Rail,Route_D,445.21
+Clothing,SKU000462,897.29,371,303,271878.87,Youth,599,2,104,4,FedEx,89.76,Supplier_C,China,7,934,30,226.85,Fail,4,Road,Route_A,384.03
+Automotive,SKU000463,576.56,87,257,148175.92,Senior,395,22,148,2,DHL,81.79,Supplier_B,USA,24,270,36,206.27,Pass,10,Rail,Route_D,528.89
+Clothing,SKU000464,140.39,335,461,64719.79,Adult,749,1,75,3,UPS,62.71,Supplier_C,Brazil,5,849,58,271.12,Fail,38,Sea,Route_D,597.43
+Clothing,SKU000465,684.91,861,387,265060.17,Adult,415,26,115,1,Local Courier,11.91,Supplier_A,China,10,130,17,399.26,Fail,38,Road,Route_D,484.33
+Automotive,SKU000466,234.94,978,22,5168.68,Youth,451,9,105,6,FedEx,48.64,Supplier_D,China,11,167,9,412.62,Fail,18,Rail,Route_B,740.94
+Furniture,SKU000467,251.2,164,464,116556.8,Youth,336,26,62,8,DHL,32.66,Supplier_A,USA,2,798,47,390.69,Fail,17,Road,Route_A,455.25
+Automotive,SKU000468,422.47,855,132,55766.04,Adult,175,1,58,3,DHL,68.12,Supplier_D,Germany,25,999,10,360.22,Pass,41,Air,Route_A,489.93
+Electronics,SKU000469,83.33,214,271,22582.43,Senior,567,23,25,11,DHL,99.98,Supplier_B,China,9,60,49,367.97,Pass,5,Air,Route_C,511.06
+Clothing,SKU000470,972.8,547,62,60313.6,Youth,27,4,190,6,Local Courier,91.05,Supplier_D,Germany,8,742,42,488.04,Pass,28,Road,Route_B,656.45
+Food,SKU000471,592.26,187,167,98907.42,Youth,915,10,87,9,FedEx,38.73,Supplier_D,USA,2,743,10,251.31,Fail,19,Air,Route_A,445.95
+Automotive,SKU000472,323.74,618,80,25899.2,Youth,368,2,141,14,UPS,29.68,Supplier_D,China,3,317,59,142.24,Fail,30,Air,Route_C,471.4
+Electronics,SKU000473,958.33,970,8,7666.64,Youth,129,5,129,4,Local Courier,36.7,Supplier_B,China,25,387,9,171.91,Fail,22,Rail,Route_B,443.07
+Clothing,SKU000474,932.81,543,74,69027.94,Adult,911,12,1,5,Local Courier,96.75,Supplier_D,China,13,527,53,123.33,Fail,7,Sea,Route_B,465.3
+Food,SKU000475,369.69,915,147,54344.43,Youth,849,25,178,10,FedEx,39.83,Supplier_B,USA,14,115,31,317.18,Fail,3,Air,Route_A,413.23
+Automotive,SKU000476,407.24,178,196,79819.04,Youth,837,29,75,14,DHL,26.54,Supplier_D,Germany,7,666,56,467.12,Fail,24,Road,Route_C,767.1
+Clothing,SKU000477,86.94,143,169,14692.86,Youth,667,13,163,9,DHL,24.06,Supplier_C,Brazil,22,482,8,363.27,Pass,40,Rail,Route_B,488.67
+Electronics,SKU000478,188.83,329,438,82707.54,Senior,131,3,126,10,UPS,78.03,Supplier_C,India,13,913,16,147.48,Pass,1,Road,Route_A,458.01
+Clothing,SKU000479,515.58,103,285,146940.3,Adult,185,18,158,9,UPS,93.35,Supplier_A,Germany,8,732,8,204.11,Pass,2,Road,Route_D,450.06
+Automotive,SKU000480,61.82,971,465,28746.3,Youth,991,11,20,3,DHL,31.04,Supplier_C,Germany,20,648,4,404.56,Pass,43,Rail,Route_B,554.98
+Food,SKU000481,417.83,835,428,178831.24,Senior,204,29,73,4,Local Courier,87.27,Supplier_A,Brazil,16,768,26,102.64,Fail,41,Air,Route_C,446.56
+Food,SKU000482,432.84,244,275,119031.0,Adult,777,22,58,9,DHL,10.08,Supplier_B,Brazil,16,84,15,233.93,Fail,32,Air,Route_D,268.32
+Electronics,SKU000483,145.14,223,141,20464.74,Senior,263,20,3,13,Local Courier,72.53,Supplier_D,Germany,21,177,43,487.22,Pass,32,Sea,Route_C,799.01
+Electronics,SKU000484,933.75,812,338,315607.5,Adult,462,7,15,4,FedEx,33.32,Supplier_B,USA,22,940,11,80.7,Pass,30,Sea,Route_A,368.36
+Electronics,SKU000485,360.04,557,88,31683.52,Youth,865,25,87,5,UPS,8.69,Supplier_A,USA,8,272,54,113.18,Fail,44,Rail,Route_A,287.49
+Electronics,SKU000486,248.31,337,150,37246.5,Senior,9,17,111,1,UPS,70.92,Supplier_A,Germany,11,625,5,96.62,Pass,18,Air,Route_D,437.46
+Automotive,SKU000487,383.04,642,483,185008.32,Youth,121,9,167,10,FedEx,84.41,Supplier_C,Germany,21,400,9,68.61,Pass,27,Road,Route_C,359.03
+Electronics,SKU000488,895.24,652,209,187105.16,Senior,620,15,171,12,FedEx,57.32,Supplier_D,USA,24,420,51,412.06,Fail,40,Sea,Route_D,757.66
+Food,SKU000489,589.92,228,489,288470.88,Senior,851,25,12,5,DHL,48.15,Supplier_C,USA,18,702,25,434.45,Pass,31,Air,Route_B,758.52
+Furniture,SKU000490,213.14,278,281,59892.34,Youth,629,18,144,1,FedEx,47.52,Supplier_B,USA,26,698,25,418.13,Fail,14,Sea,Route_C,563.43
+Clothing,SKU000491,680.32,897,270,183686.4,Senior,73,3,72,12,UPS,65.21,Supplier_D,Brazil,10,93,1,236.02,Fail,31,Air,Route_A,409.2
+Food,SKU000492,575.38,193,103,59264.14,Senior,663,13,88,11,UPS,36.88,Supplier_B,China,9,411,9,387.25,Fail,27,Air,Route_A,559.63
+Electronics,SKU000493,52.74,581,138,7278.12,Youth,973,12,119,10,FedEx,61.29,Supplier_D,China,9,266,10,421.07,Fail,38,Rail,Route_B,505.02
+Food,SKU000494,219.92,835,67,14734.64,Senior,392,7,106,13,Local Courier,43.76,Supplier_C,Brazil,29,168,44,111.81,Fail,23,Road,Route_B,315.53
+Furniture,SKU000495,91.61,465,161,14749.21,Senior,753,26,72,6,FedEx,11.69,Supplier_C,China,11,313,45,153.51,Pass,30,Road,Route_A,269.31
+Clothing,SKU000496,135.02,479,131,17687.62,Youth,162,15,120,6,FedEx,67.34,Supplier_A,Brazil,1,800,52,246.4,Pass,32,Rail,Route_C,489.51
+Food,SKU000497,287.72,584,482,138681.04,Youth,467,2,166,10,FedEx,30.68,Supplier_D,Brazil,23,947,9,414.92,Fail,5,Sea,Route_D,605.91
+Furniture,SKU000498,283.17,121,253,71642.01,Senior,279,26,173,12,FedEx,50.89,Supplier_D,China,12,356,42,445.68,Pass,16,Rail,Route_D,616.29
+Clothing,SKU000499,143.4,88,123,17638.2,Youth,709,26,99,11,DHL,78.27,Supplier_B,USA,29,240,39,129.49,Pass,3,Air,Route_A,485.2
+Clothing,SKU000500,768.5,613,8,6148.0,Adult,688,9,83,14,DHL,30.18,Supplier_C,Germany,20,762,39,372.47,Fail,33,Air,Route_C,597.07
+Automotive,SKU000501,274.54,824,296,81263.84,Youth,243,7,47,9,UPS,86.15,Supplier_B,Brazil,11,380,45,395.19,Fail,21,Rail,Route_D,521.36
+Electronics,SKU000502,859.89,860,234,201214.26,Senior,123,10,73,11,UPS,15.45,Supplier_D,India,25,899,54,474.77,Pass,13,Sea,Route_A,622.99
+Furniture,SKU000503,439.71,164,24,10553.04,Adult,733,27,167,10,DHL,79.06,Supplier_D,India,29,761,1,30.78,Pass,49,Sea,Route_B,293.81
+Automotive,SKU000504,632.14,140,187,118210.18,Youth,138,11,70,1,FedEx,57.47,Supplier_B,Brazil,22,568,31,44.24,Fail,36,Road,Route_C,124.44
+Clothing,SKU000505,392.37,63,462,181274.94,Senior,937,16,81,14,DHL,47.34,Supplier_D,Brazil,1,577,47,449.91,Pass,37,Air,Route_B,543.83
+Electronics,SKU000506,113.52,47,476,54035.52,Youth,430,24,65,12,DHL,64.14,Supplier_D,USA,1,793,1,119.76,Fail,41,Sea,Route_C,340.08
+Electronics,SKU000507,166.94,955,316,52753.04,Adult,419,29,17,1,Local Courier,38.16,Supplier_D,India,18,643,43,483.79,Pass,49,Rail,Route_A,764.42
+Food,SKU000508,40.9,229,46,1881.4,Youth,703,22,80,14,FedEx,46.98,Supplier_A,USA,22,204,17,389.93,Fail,24,Rail,Route_A,523.47
+Furniture,SKU000509,215.77,11,307,66241.39,Adult,414,9,181,13,FedEx,23.41,Supplier_A,China,16,647,4,122.99,Pass,24,Road,Route_C,370.46
+Furniture,SKU000510,944.6,925,292,275823.2,Senior,872,6,150,5,UPS,83.82,Supplier_D,Germany,27,549,46,187.91,Pass,34,Rail,Route_D,404.93
+Clothing,SKU000511,549.02,661,410,225098.2,Senior,569,24,156,1,Local Courier,12.22,Supplier_D,Germany,5,322,17,345.82,Fail,37,Air,Route_A,419.1
+Food,SKU000512,857.09,71,459,393404.31,Senior,637,10,57,1,UPS,22.96,Supplier_D,Germany,20,653,19,452.44,Pass,8,Road,Route_A,680.91
+Furniture,SKU000513,506.82,542,342,173332.44,Youth,461,16,11,1,FedEx,98.77,Supplier_D,Brazil,16,126,46,289.35,Pass,13,Rail,Route_A,597.48
+Electronics,SKU000514,70.99,561,275,19522.25,Youth,606,12,23,6,FedEx,17.22,Supplier_B,Brazil,11,996,59,28.82,Fail,2,Sea,Route_D,256.04
+Electronics,SKU000515,183.96,532,145,26674.2,Senior,532,20,82,11,Local Courier,13.5,Supplier_C,Brazil,17,300,32,228.21,Fail,39,Road,Route_A,354.89
+Electronics,SKU000516,196.14,619,28,5491.92,Senior,585,15,184,7,FedEx,44.5,Supplier_A,Germany,21,186,31,245.21,Pass,43,Air,Route_C,406.35
+Clothing,SKU000517,525.25,857,467,245291.75,Youth,781,18,161,6,Local Courier,26.62,Supplier_C,Brazil,9,663,4,154.21,Pass,36,Road,Route_C,227.78
+Automotive,SKU000518,541.05,758,41,22183.05,Senior,448,20,61,6,UPS,48.57,Supplier_B,USA,22,334,49,344.95,Pass,13,Rail,Route_D,547.72
+Electronics,SKU000519,561.85,672,486,273059.1,Youth,324,6,159,9,Local Courier,84.48,Supplier_B,USA,13,564,10,332.38,Fail,9,Air,Route_C,604.97
+Automotive,SKU000520,17.93,991,187,3352.91,Youth,736,2,69,8,UPS,37.58,Supplier_A,India,7,920,22,86.36,Pass,22,Sea,Route_D,261.38
+Automotive,SKU000521,862.5,455,312,269100.0,Senior,947,4,162,5,DHL,62.34,Supplier_A,Brazil,6,482,58,261.74,Fail,0,Rail,Route_C,585.53
+Automotive,SKU000522,333.67,502,474,158159.58,Senior,217,23,82,14,UPS,58.34,Supplier_D,China,12,833,42,109.25,Pass,2,Rail,Route_C,242.66
+Furniture,SKU000523,723.95,225,106,76738.7,Youth,753,24,141,2,UPS,58.23,Supplier_D,Brazil,19,601,47,369.74,Fail,10,Air,Route_D,540.88
+Electronics,SKU000524,497.43,792,85,42281.55,Youth,992,2,19,14,Local Courier,79.96,Supplier_B,USA,10,733,6,188.47,Pass,24,Sea,Route_D,395.78
+Electronics,SKU000525,831.35,734,387,321732.45,Youth,492,25,155,13,Local Courier,15.0,Supplier_B,China,24,110,35,294.89,Pass,31,Road,Route_A,465.06
+Food,SKU000526,299.74,341,381,114200.94,Adult,18,20,184,14,DHL,89.94,Supplier_B,India,27,860,43,461.54,Fail,32,Rail,Route_C,577.48
+Automotive,SKU000527,400.4,7,265,106106.0,Adult,636,27,33,1,Local Courier,69.22,Supplier_B,USA,23,517,59,358.72,Fail,17,Air,Route_B,579.82
+Automotive,SKU000528,888.07,694,438,388974.66,Senior,337,18,117,1,UPS,24.89,Supplier_B,Brazil,25,231,16,25.65,Pass,15,Road,Route_B,349.79
+Furniture,SKU000529,807.69,911,334,269768.46,Youth,143,12,145,5,Local Courier,34.75,Supplier_C,USA,13,840,56,105.84,Pass,11,Air,Route_C,412.15
+Clothing,SKU000530,693.72,945,377,261532.44,Youth,38,27,100,13,DHL,69.7,Supplier_D,China,14,67,5,198.98,Fail,2,Road,Route_C,320.89
+Automotive,SKU000531,333.36,783,237,79006.32,Youth,609,23,128,5,DHL,17.23,Supplier_B,USA,23,886,36,287.36,Pass,8,Rail,Route_B,573.84
+Furniture,SKU000532,781.22,704,178,139057.16,Youth,779,4,117,13,UPS,19.01,Supplier_A,USA,27,254,7,55.16,Pass,23,Road,Route_A,319.74
+Clothing,SKU000533,306.02,265,30,9180.6,Youth,206,13,77,13,UPS,38.96,Supplier_B,Germany,18,888,36,153.16,Fail,9,Road,Route_A,388.53
+Food,SKU000534,965.04,162,77,74308.08,Senior,231,3,93,14,UPS,30.36,Supplier_B,Germany,11,497,38,466.16,Fail,0,Air,Route_B,556.53
+Electronics,SKU000535,740.97,746,479,354924.63,Senior,364,26,164,1,Local Courier,29.38,Supplier_A,USA,5,485,14,304.63,Pass,22,Sea,Route_D,615.45
+Electronics,SKU000536,58.67,52,339,19889.13,Youth,717,23,60,14,FedEx,57.65,Supplier_B,Brazil,23,27,6,385.78,Fail,1,Air,Route_A,609.27
+Automotive,SKU000537,985.67,449,306,301615.02,Adult,47,23,75,1,UPS,43.7,Supplier_C,Germany,28,776,22,105.16,Fail,10,Rail,Route_A,190.65
+Furniture,SKU000538,812.04,539,336,272845.44,Adult,23,16,44,5,Local Courier,88.09,Supplier_B,Germany,18,937,2,290.66,Pass,43,Air,Route_B,538.52
+Food,SKU000539,922.21,805,420,387328.2,Youth,169,29,174,6,DHL,20.04,Supplier_A,China,6,338,52,350.3,Fail,14,Rail,Route_D,417.51
+Furniture,SKU000540,581.4,440,299,173838.6,Youth,302,23,62,6,DHL,72.77,Supplier_B,USA,29,560,5,336.52,Fail,34,Road,Route_B,600.45
+Food,SKU000541,347.64,280,71,24682.44,Senior,39,7,174,7,UPS,76.21,Supplier_B,Brazil,29,533,1,229.93,Pass,18,Air,Route_D,586.61
+Electronics,SKU000542,955.09,363,234,223491.06,Senior,765,1,144,8,DHL,66.97,Supplier_A,China,13,175,12,369.02,Pass,36,Road,Route_D,446.2
+Electronics,SKU000543,255.14,882,18,4592.52,Adult,224,25,56,5,UPS,29.41,Supplier_D,China,1,935,43,30.04,Pass,31,Sea,Route_A,134.15
+Furniture,SKU000544,545.58,266,71,38736.18,Youth,811,25,68,9,Local Courier,74.12,Supplier_D,India,18,735,4,236.79,Fail,37,Air,Route_C,569.36
+Electronics,SKU000545,665.26,317,387,257455.62,Senior,249,13,163,11,FedEx,62.54,Supplier_D,Brazil,19,950,16,352.09,Fail,6,Air,Route_D,535.72
+Furniture,SKU000546,127.18,676,298,37899.64,Adult,233,16,183,13,Local Courier,71.31,Supplier_A,Germany,11,503,58,399.32,Pass,15,Sea,Route_A,566.4
+Clothing,SKU000547,579.09,835,185,107131.65,Senior,456,7,114,8,Local Courier,35.06,Supplier_C,USA,8,3,17,487.11,Fail,14,Sea,Route_A,588.35
+Clothing,SKU000548,657.24,394,436,286556.64,Adult,16,24,92,3,UPS,26.31,Supplier_A,Germany,16,207,43,206.54,Fail,46,Air,Route_D,363.49
+Furniture,SKU000549,575.5,283,241,138695.5,Senior,380,6,137,12,UPS,52.84,Supplier_A,India,3,609,51,404.79,Pass,22,Air,Route_C,595.67
+Food,SKU000550,53.7,302,243,13049.1,Senior,695,6,139,3,UPS,34.41,Supplier_A,USA,17,96,9,160.31,Pass,25,Road,Route_A,439.94
+Food,SKU000551,122.62,886,244,29919.28,Senior,80,4,67,1,FedEx,15.27,Supplier_C,Brazil,15,680,33,229.4,Fail,13,Rail,Route_A,536.54
+Automotive,SKU000552,330.89,28,376,124414.64,Youth,965,15,24,7,Local Courier,8.55,Supplier_B,USA,9,433,17,233.65,Pass,43,Air,Route_B,285.01
+Clothing,SKU000553,991.97,462,458,454322.26,Senior,549,3,102,2,UPS,93.53,Supplier_D,Germany,26,190,7,153.86,Fail,28,Rail,Route_D,532.95
+Automotive,SKU000554,982.09,409,128,125707.52,Senior,665,5,115,5,FedEx,61.84,Supplier_C,Germany,26,299,7,34.87,Pass,48,Air,Route_A,186.43
+Furniture,SKU000555,759.89,90,362,275080.18,Senior,7,20,64,10,DHL,30.7,Supplier_C,Brazil,3,61,54,406.27,Fail,28,Road,Route_A,625.46
+Clothing,SKU000556,690.0,898,149,102810.0,Senior,195,23,153,14,FedEx,31.03,Supplier_B,Germany,29,273,26,171.12,Fail,22,Rail,Route_D,246.02
+Food,SKU000557,758.97,240,493,374172.21,Youth,739,3,128,7,Local Courier,13.77,Supplier_B,China,12,21,42,343.52,Fail,22,Road,Route_D,383.67
+Food,SKU000558,803.34,60,29,23296.86,Youth,455,7,70,11,Local Courier,48.17,Supplier_D,China,19,490,57,377.67,Pass,24,Road,Route_A,497.77
+Electronics,SKU000559,107.98,448,82,8854.36,Adult,113,26,15,3,Local Courier,30.56,Supplier_A,Brazil,15,607,35,409.71,Pass,7,Rail,Route_C,604.98
+Automotive,SKU000560,444.65,603,83,36905.95,Youth,434,6,136,4,DHL,21.69,Supplier_A,India,7,791,4,480.93,Fail,3,Sea,Route_C,713.64
+Electronics,SKU000561,178.06,339,485,86359.1,Adult,854,2,75,2,DHL,19.55,Supplier_B,China,29,319,23,24.73,Pass,21,Sea,Route_B,123.32
+Electronics,SKU000562,733.11,955,266,195007.26,Youth,625,4,36,3,DHL,40.13,Supplier_C,China,16,68,54,253.31,Fail,12,Rail,Route_D,394.44
+Clothing,SKU000563,590.0,636,262,154580.0,Adult,958,1,52,11,FedEx,17.78,Supplier_B,India,14,345,8,173.69,Pass,3,Rail,Route_C,466.37
+Clothing,SKU000564,962.68,527,313,301318.84,Adult,426,10,110,6,Local Courier,52.01,Supplier_C,China,7,585,19,376.31,Fail,24,Rail,Route_B,661.74
+Automotive,SKU000565,989.45,634,85,84103.25,Adult,888,29,100,3,FedEx,16.2,Supplier_A,India,2,486,5,334.37,Fail,4,Rail,Route_D,442.73
+Clothing,SKU000566,142.21,207,443,62999.03,Adult,636,10,61,3,FedEx,42.64,Supplier_B,USA,5,378,6,482.63,Pass,46,Air,Route_C,691.57
+Food,SKU000567,538.88,98,132,71132.16,Adult,33,4,70,11,FedEx,14.8,Supplier_D,Germany,21,19,34,472.65,Pass,30,Air,Route_A,728.02
+Furniture,SKU000568,938.36,348,222,208315.92,Senior,832,4,28,2,FedEx,39.5,Supplier_D,Germany,23,631,57,45.09,Fail,0,Rail,Route_A,293.4
+Furniture,SKU000569,733.21,82,341,250024.61,Youth,884,10,56,12,DHL,10.36,Supplier_D,USA,29,957,58,436.78,Fail,9,Road,Route_D,542.61
+Automotive,SKU000570,143.83,924,306,44011.98,Senior,479,6,123,3,DHL,36.83,Supplier_B,Brazil,13,202,37,119.5,Fail,45,Air,Route_D,275.89
+Automotive,SKU000571,947.37,412,217,205579.29,Youth,815,20,26,3,FedEx,34.01,Supplier_C,India,21,298,58,95.68,Pass,33,Road,Route_A,190.15
+Furniture,SKU000572,898.82,389,449,403570.18,Senior,855,21,71,9,DHL,20.98,Supplier_A,Brazil,27,69,4,299.19,Fail,17,Road,Route_A,613.05
+Automotive,SKU000573,334.79,898,184,61601.36,Youth,292,5,131,3,Local Courier,7.32,Supplier_C,India,28,508,30,217.64,Fail,35,Air,Route_D,331.52
+Automotive,SKU000574,861.26,567,424,365174.24,Adult,158,27,58,12,Local Courier,22.16,Supplier_C,India,19,447,10,82.41,Pass,11,Rail,Route_A,209.59
+Automotive,SKU000575,615.38,713,327,201229.26,Youth,840,4,176,10,UPS,10.96,Supplier_D,USA,9,749,33,411.43,Fail,44,Rail,Route_A,575.87
+Food,SKU000576,34.89,572,19,662.91,Adult,809,13,140,5,FedEx,36.29,Supplier_D,China,4,92,24,302.14,Pass,36,Air,Route_D,594.15
+Automotive,SKU000577,843.03,870,355,299275.65,Adult,136,22,47,5,Local Courier,95.83,Supplier_A,India,22,806,51,355.17,Pass,15,Road,Route_C,521.25
+Furniture,SKU000578,513.45,121,170,87286.5,Senior,898,23,89,11,FedEx,98.66,Supplier_D,Germany,20,487,25,327.18,Fail,23,Rail,Route_A,685.31
+Automotive,SKU000579,446.82,867,94,42001.08,Senior,573,6,69,14,DHL,25.04,Supplier_A,China,18,701,4,342.81,Fail,23,Road,Route_A,582.09
+Clothing,SKU000580,467.99,372,57,26675.43,Youth,30,16,47,6,Local Courier,59.7,Supplier_D,China,12,821,14,98.54,Fail,42,Rail,Route_A,204.47
+Automotive,SKU000581,494.81,156,81,40079.61,Adult,570,25,192,8,DHL,23.74,Supplier_D,India,16,134,37,172.28,Pass,3,Sea,Route_D,287.78
+Automotive,SKU000582,452.86,307,348,157595.28,Senior,797,25,99,2,FedEx,86.98,Supplier_B,China,11,795,24,235.44,Pass,38,Rail,Route_C,350.65
+Food,SKU000583,519.78,21,45,23390.1,Youth,280,12,179,14,UPS,60.78,Supplier_A,Germany,19,740,51,52.01,Pass,47,Road,Route_D,363.39
+Clothing,SKU000584,593.83,374,221,131236.43,Youth,380,26,14,7,DHL,86.55,Supplier_D,Brazil,21,530,23,479.28,Fail,37,Road,Route_A,720.55
+Food,SKU000585,350.63,251,300,105189.0,Senior,207,9,131,5,Local Courier,38.28,Supplier_B,India,26,623,6,237.05,Pass,35,Rail,Route_C,324.05
+Furniture,SKU000586,700.99,948,77,53976.23,Youth,935,24,28,14,DHL,34.32,Supplier_C,India,27,724,47,82.56,Pass,26,Air,Route_A,184.61
+Electronics,SKU000587,657.48,591,281,184751.88,Adult,134,15,88,1,UPS,29.71,Supplier_C,Brazil,9,440,56,302.09,Pass,34,Rail,Route_A,417.59
+Furniture,SKU000588,211.74,244,477,100999.98,Adult,308,7,127,11,UPS,96.41,Supplier_D,Germany,6,311,33,452.71,Fail,17,Rail,Route_D,637.53
+Electronics,SKU000589,61.88,998,192,11880.96,Senior,540,22,45,13,Local Courier,87.96,Supplier_A,India,13,347,44,358.36,Pass,6,Rail,Route_A,481.03
+Automotive,SKU000590,27.86,476,378,10531.08,Adult,154,1,162,4,Local Courier,22.22,Supplier_A,USA,7,449,41,408.95,Pass,43,Road,Route_C,480.33
+Automotive,SKU000591,612.64,784,464,284264.96,Youth,571,22,152,13,DHL,97.36,Supplier_A,Germany,18,651,56,93.62,Pass,41,Road,Route_A,413.65
+Automotive,SKU000592,157.03,460,381,59828.43,Senior,843,23,37,6,UPS,95.81,Supplier_B,China,16,8,9,463.18,Pass,3,Air,Route_C,701.61
+Electronics,SKU000593,625.7,292,25,15642.5,Youth,553,15,92,13,FedEx,91.41,Supplier_D,Brazil,20,546,12,28.66,Pass,23,Rail,Route_A,291.61
+Food,SKU000594,136.3,654,88,11994.4,Adult,918,12,172,13,DHL,67.62,Supplier_C,USA,21,271,14,211.07,Fail,43,Rail,Route_C,437.64
+Electronics,SKU000595,363.06,180,196,71159.76,Youth,119,20,107,11,UPS,78.34,Supplier_A,China,4,197,5,417.54,Pass,40,Rail,Route_D,555.33
+Automotive,SKU000596,449.55,709,478,214884.9,Senior,756,18,108,5,DHL,32.25,Supplier_D,India,26,594,19,148.92,Pass,8,Rail,Route_D,440.88
+Automotive,SKU000597,28.46,14,401,11412.46,Senior,258,19,156,3,FedEx,49.68,Supplier_D,Brazil,27,813,59,439.32,Pass,36,Air,Route_A,720.21
+Clothing,SKU000598,373.14,327,65,24254.1,Youth,319,22,143,11,DHL,67.26,Supplier_D,USA,10,660,41,220.81,Pass,22,Air,Route_A,505.17
+Clothing,SKU000599,993.23,26,314,311874.22,Youth,270,14,129,12,UPS,90.77,Supplier_D,USA,3,883,18,209.35,Fail,33,Rail,Route_A,594.65
+Automotive,SKU000600,352.01,416,410,144324.1,Adult,127,13,35,11,Local Courier,31.93,Supplier_C,Germany,10,475,15,349.64,Pass,46,Sea,Route_C,587.09
+Clothing,SKU000601,384.86,119,224,86208.64,Youth,815,7,1,12,FedEx,31.17,Supplier_D,Brazil,11,44,51,147.22,Fail,43,Rail,Route_B,343.89
+Clothing,SKU000602,120.98,108,281,33995.38,Adult,34,19,134,3,UPS,47.65,Supplier_A,India,19,264,14,277.84,Fail,2,Sea,Route_A,394.52
+Food,SKU000603,185.71,310,23,4271.33,Adult,578,7,55,10,UPS,7.42,Supplier_D,USA,28,147,37,50.53,Pass,19,Air,Route_A,132.06
+Food,SKU000604,987.34,533,432,426530.88,Adult,886,5,39,2,DHL,62.59,Supplier_D,China,8,353,12,181.72,Fail,27,Sea,Route_B,424.1
+Electronics,SKU000605,609.7,347,67,40849.9,Youth,777,22,102,9,DHL,11.0,Supplier_B,India,5,973,27,458.49,Fail,14,Sea,Route_B,600.04
+Automotive,SKU000606,222.49,738,101,22471.49,Adult,914,8,33,12,DHL,81.57,Supplier_D,Brazil,16,857,36,158.96,Pass,23,Air,Route_B,443.13
+Electronics,SKU000607,227.87,755,225,51270.75,Adult,187,11,13,11,Local Courier,94.55,Supplier_B,India,8,841,7,419.45,Fail,27,Sea,Route_A,704.78
+Clothing,SKU000608,129.57,572,13,1684.41,Senior,459,25,52,4,UPS,61.12,Supplier_A,Germany,25,175,19,307.69,Fail,43,Air,Route_D,500.25
+Electronics,SKU000609,258.92,981,334,86479.28,Senior,558,21,158,12,UPS,84.05,Supplier_A,India,26,235,22,193.41,Pass,0,Air,Route_A,349.34
+Food,SKU000610,268.42,703,393,105489.06,Senior,5,21,144,10,DHL,21.16,Supplier_A,India,10,222,52,142.27,Fail,25,Air,Route_A,249.77
+Automotive,SKU000611,441.49,738,303,133771.47,Adult,260,16,17,6,FedEx,49.82,Supplier_D,India,20,624,56,257.99,Fail,19,Road,Route_B,530.16
+Clothing,SKU000612,135.28,373,93,12581.04,Adult,455,24,20,6,FedEx,77.61,Supplier_A,USA,8,34,16,256.48,Pass,6,Rail,Route_C,442.4
+Food,SKU000613,847.29,6,78,66088.62,Senior,422,29,24,6,FedEx,63.93,Supplier_D,China,16,203,32,161.26,Pass,5,Rail,Route_A,260.26
+Automotive,SKU000614,587.59,102,435,255601.65,Senior,844,21,104,14,DHL,44.02,Supplier_A,USA,20,653,34,365.8,Fail,29,Air,Route_A,568.17
+Electronics,SKU000615,91.84,31,100,9184.0,Youth,777,5,177,6,DHL,74.58,Supplier_C,USA,9,88,44,467.89,Fail,45,Rail,Route_C,743.06
+Clothing,SKU000616,425.87,793,447,190363.89,Adult,885,28,46,11,FedEx,59.56,Supplier_A,Germany,28,381,29,318.57,Pass,17,Road,Route_C,534.8
+Furniture,SKU000617,142.64,314,175,24962.0,Senior,233,15,95,13,FedEx,14.35,Supplier_A,Brazil,10,857,33,460.07,Pass,14,Rail,Route_D,646.87
+Food,SKU000618,692.8,477,230,159344.0,Adult,474,24,32,12,UPS,10.79,Supplier_D,USA,9,200,14,225.84,Pass,22,Air,Route_C,362.43
+Furniture,SKU000619,331.81,559,386,128078.66,Senior,77,29,136,12,DHL,91.7,Supplier_B,China,18,258,55,394.65,Fail,13,Sea,Route_B,715.43
+Electronics,SKU000620,29.33,12,254,7449.82,Senior,939,16,89,11,DHL,50.87,Supplier_A,USA,6,939,49,266.76,Fail,22,Sea,Route_B,568.09
+Clothing,SKU000621,848.93,901,126,106965.18,Senior,293,18,180,8,Local Courier,98.1,Supplier_A,USA,2,236,15,208.99,Fail,34,Sea,Route_B,383.04
+Food,SKU000622,812.02,505,173,140479.46,Youth,463,29,87,8,FedEx,87.07,Supplier_C,Brazil,29,580,34,395.13,Fail,21,Air,Route_D,762.13
+Furniture,SKU000623,613.1,249,343,210293.3,Youth,408,25,125,1,DHL,79.57,Supplier_A,Germany,23,945,4,112.18,Pass,14,Air,Route_B,386.87
+Automotive,SKU000624,88.85,646,20,1777.0,Youth,874,9,120,10,UPS,20.98,Supplier_C,India,28,991,14,353.05,Pass,43,Rail,Route_B,571.2
+Food,SKU000625,517.46,783,419,216815.74,Senior,843,21,85,13,DHL,28.96,Supplier_D,Brazil,20,58,32,117.78,Pass,49,Road,Route_D,255.45
+Electronics,SKU000626,727.66,531,121,88046.86,Youth,314,5,161,6,Local Courier,85.95,Supplier_B,USA,25,595,33,288.41,Pass,12,Sea,Route_C,538.68
+Furniture,SKU000627,772.78,402,6,4636.68,Senior,475,23,68,4,UPS,82.23,Supplier_B,Germany,25,738,4,38.66,Fail,37,Sea,Route_C,321.98
+Electronics,SKU000628,133.83,316,199,26632.17,Adult,748,18,81,6,DHL,38.08,Supplier_D,China,1,736,30,360.9,Fail,20,Sea,Route_B,514.51
+Food,SKU000629,264.26,355,172,45452.72,Adult,33,8,138,7,UPS,68.06,Supplier_B,USA,21,914,32,255.12,Fail,22,Sea,Route_B,483.24
+Clothing,SKU000630,209.16,501,295,61702.2,Youth,619,15,9,2,DHL,94.7,Supplier_C,Brazil,5,427,22,409.67,Pass,23,Road,Route_B,729.5
+Automotive,SKU000631,786.35,369,151,118738.85,Senior,704,15,58,13,DHL,9.29,Supplier_A,Brazil,22,5,32,468.05,Pass,20,Rail,Route_D,691.93
+Electronics,SKU000632,44.37,627,277,12290.49,Youth,250,23,150,4,FedEx,51.35,Supplier_D,India,3,167,42,357.04,Pass,5,Rail,Route_B,567.22
+Clothing,SKU000633,931.22,92,365,339895.3,Senior,942,3,112,1,UPS,82.07,Supplier_D,India,19,955,8,126.87,Pass,43,Road,Route_B,426.99
+Automotive,SKU000634,403.75,266,478,192992.5,Adult,367,27,90,8,UPS,67.46,Supplier_D,USA,17,68,5,449.63,Fail,22,Sea,Route_D,641.05
+Automotive,SKU000635,259.76,26,412,107021.12,Adult,359,28,106,5,FedEx,57.46,Supplier_B,Brazil,24,102,3,337.27,Fail,30,Sea,Route_A,498.37
+Clothing,SKU000636,72.34,787,258,18663.72,Youth,67,13,75,13,FedEx,56.7,Supplier_C,Brazil,25,817,37,280.87,Fail,8,Sea,Route_B,491.74
+Electronics,SKU000637,933.98,378,206,192399.88,Senior,327,1,109,5,Local Courier,40.01,Supplier_C,Brazil,24,540,43,480.81,Pass,36,Rail,Route_C,768.75
+Electronics,SKU000638,550.59,584,399,219685.41,Senior,872,22,154,1,Local Courier,80.8,Supplier_B,USA,24,627,13,290.3,Pass,40,Air,Route_A,382.77
+Electronics,SKU000639,816.07,637,47,38355.29,Adult,666,24,140,14,Local Courier,49.63,Supplier_D,Germany,14,993,10,286.21,Pass,14,Road,Route_D,590.36
+Furniture,SKU000640,603.3,381,112,67569.6,Adult,786,3,182,5,FedEx,53.66,Supplier_A,USA,13,896,35,214.09,Pass,31,Road,Route_D,324.72
+Clothing,SKU000641,324.97,354,291,94566.27,Youth,716,24,164,6,UPS,91.53,Supplier_C,Germany,12,11,6,426.35,Fail,11,Road,Route_A,564.85
+Clothing,SKU000642,129.14,471,259,33447.26,Senior,423,6,20,11,Local Courier,16.65,Supplier_D,Germany,21,236,48,465.41,Fail,12,Sea,Route_C,623.75
+Automotive,SKU000643,518.36,788,412,213564.32,Adult,984,27,60,12,UPS,51.79,Supplier_C,India,29,431,30,459.15,Pass,25,Rail,Route_B,662.81
+Furniture,SKU000644,177.37,258,217,38489.29,Adult,462,24,145,3,UPS,29.94,Supplier_D,Brazil,5,320,58,142.31,Fail,49,Sea,Route_D,406.21
+Food,SKU000645,526.67,995,383,201714.61,Youth,622,4,70,13,Local Courier,26.37,Supplier_B,Brazil,16,318,57,56.77,Fail,9,Air,Route_D,328.19
+Automotive,SKU000646,647.24,396,4,2588.96,Adult,254,18,161,5,Local Courier,82.93,Supplier_C,USA,5,509,6,213.97,Fail,2,Rail,Route_D,371.14
+Automotive,SKU000647,107.51,701,36,3870.36,Adult,321,12,22,1,UPS,80.16,Supplier_C,India,5,294,32,144.15,Pass,0,Air,Route_B,333.1
+Automotive,SKU000648,559.71,538,181,101307.51,Adult,90,22,16,2,DHL,51.84,Supplier_B,Germany,27,118,17,397.16,Fail,5,Road,Route_C,733.78
+Furniture,SKU000649,186.47,858,422,78690.34,Youth,639,25,133,13,Local Courier,81.92,Supplier_D,Brazil,6,898,6,353.93,Fail,42,Rail,Route_D,667.93
+Furniture,SKU000650,546.09,611,89,48602.01,Youth,56,21,144,3,Local Courier,49.85,Supplier_C,China,8,895,55,203.8,Pass,25,Rail,Route_A,336.49
+Clothing,SKU000651,790.24,922,444,350866.56,Senior,722,25,38,5,Local Courier,60.66,Supplier_D,India,28,467,50,106.21,Pass,1,Sea,Route_A,390.03
+Automotive,SKU000652,793.44,203,96,76170.24,Senior,281,12,43,3,FedEx,47.1,Supplier_C,China,13,868,49,323.69,Pass,26,Air,Route_C,631.02
+Furniture,SKU000653,717.93,492,199,142868.07,Adult,753,7,181,14,DHL,55.81,Supplier_C,USA,27,248,22,440.77,Pass,26,Sea,Route_A,771.2
+Food,SKU000654,137.75,702,151,20800.25,Youth,926,10,177,6,FedEx,7.14,Supplier_B,USA,21,868,53,349.73,Pass,37,Rail,Route_A,452.13
+Automotive,SKU000655,704.7,268,20,14094.0,Senior,769,16,94,6,FedEx,76.62,Supplier_A,Brazil,24,967,34,72.99,Pass,31,Air,Route_A,295.27
+Food,SKU000656,949.59,929,469,445357.71,Youth,721,28,171,9,DHL,99.87,Supplier_C,USA,16,941,22,319.34,Pass,19,Rail,Route_D,591.24
+Food,SKU000657,10.9,12,304,3313.6,Senior,555,9,160,10,FedEx,48.35,Supplier_A,India,25,804,8,205.19,Fail,21,Sea,Route_D,470.66
+Furniture,SKU000658,197.04,592,444,87485.76,Youth,542,18,149,4,DHL,11.89,Supplier_D,India,26,132,49,343.14,Pass,29,Road,Route_A,604.34
+Electronics,SKU000659,910.17,502,237,215710.29,Adult,106,16,133,7,UPS,39.21,Supplier_A,USA,18,301,58,243.22,Pass,2,Rail,Route_D,492.5
+Food,SKU000660,618.04,15,461,284916.44,Youth,295,4,20,8,UPS,76.53,Supplier_A,Brazil,6,220,59,71.06,Fail,4,Air,Route_C,181.47
+Clothing,SKU000661,217.68,565,107,23291.76,Adult,11,17,165,14,FedEx,95.82,Supplier_C,China,1,614,3,123.07,Pass,43,Road,Route_C,378.72
+Food,SKU000662,536.99,521,255,136932.45,Youth,303,2,190,4,FedEx,33.95,Supplier_A,India,15,359,27,414.81,Fail,25,Rail,Route_A,522.19
+Clothing,SKU000663,891.92,253,156,139139.52,Youth,668,3,75,1,UPS,21.38,Supplier_C,USA,14,767,9,191.59,Pass,47,Road,Route_A,434.5
+Food,SKU000664,194.87,190,480,93537.6,Youth,214,23,86,10,FedEx,32.58,Supplier_D,Germany,15,65,3,397.54,Pass,17,Sea,Route_B,486.34
+Automotive,SKU000665,933.22,433,5,4666.1,Youth,313,15,8,1,UPS,83.54,Supplier_D,Brazil,27,748,26,71.32,Pass,25,Sea,Route_D,311.24
+Electronics,SKU000666,501.21,990,187,93726.27,Adult,661,10,146,1,FedEx,34.58,Supplier_B,Germany,26,574,21,438.46,Fail,5,Road,Route_A,528.25
+Food,SKU000667,24.06,789,461,11091.66,Youth,73,2,168,6,Local Courier,94.66,Supplier_B,USA,6,237,23,406.02,Fail,29,Sea,Route_A,563.07
+Automotive,SKU000668,349.68,629,376,131479.68,Adult,998,29,169,5,UPS,22.8,Supplier_B,India,19,564,58,456.54,Pass,7,Air,Route_A,640.14
+Automotive,SKU000669,253.81,61,284,72082.04,Adult,421,26,121,8,UPS,47.7,Supplier_D,Brazil,15,115,48,486.52,Pass,12,Air,Route_C,790.8
+Automotive,SKU000670,567.01,999,275,155927.75,Senior,63,5,66,2,UPS,61.56,Supplier_A,China,3,453,3,438.66,Fail,12,Sea,Route_C,524.02
+Food,SKU000671,805.03,918,419,337307.57,Adult,193,21,119,8,UPS,50.94,Supplier_A,Brazil,7,221,53,260.5,Pass,22,Air,Route_D,414.72
+Clothing,SKU000672,954.86,948,176,168055.36,Senior,450,2,6,5,DHL,26.36,Supplier_B,India,27,899,41,269.34,Fail,21,Air,Route_B,468.88
+Furniture,SKU000673,65.71,453,44,2891.24,Youth,594,13,26,6,DHL,25.83,Supplier_D,China,15,620,30,358.99,Pass,6,Rail,Route_B,621.79
+Automotive,SKU000674,332.45,2,397,131982.65,Adult,985,18,175,3,DHL,7.28,Supplier_B,USA,3,14,3,170.25,Pass,46,Sea,Route_B,425.29
+Electronics,SKU000675,432.64,871,3,1297.92,Senior,416,7,117,4,Local Courier,90.52,Supplier_D,Germany,27,142,22,271.03,Fail,45,Rail,Route_A,404.76
+Clothing,SKU000676,866.41,908,152,131694.32,Adult,868,6,85,3,Local Courier,57.72,Supplier_C,India,25,395,44,110.26,Fail,44,Air,Route_B,427.28
+Electronics,SKU000677,716.95,537,261,187123.95,Adult,143,28,100,12,UPS,29.76,Supplier_C,India,5,902,19,98.2,Fail,15,Road,Route_C,235.64
+Food,SKU000678,28.17,171,255,7183.35,Senior,216,21,80,10,Local Courier,42.56,Supplier_B,Brazil,9,199,12,388.74,Pass,49,Rail,Route_B,564.6
+Electronics,SKU000679,496.94,528,44,21865.36,Youth,760,21,59,7,DHL,59.64,Supplier_D,USA,15,834,11,492.93,Pass,7,Road,Route_D,634.35
+Clothing,SKU000680,763.28,824,404,308365.12,Youth,631,19,71,2,Local Courier,30.37,Supplier_B,India,21,508,59,248.88,Fail,16,Air,Route_D,527.81
+Food,SKU000681,50.84,372,404,20539.36,Senior,967,1,17,9,DHL,94.1,Supplier_D,Brazil,2,544,45,280.33,Pass,29,Rail,Route_B,607.27
+Electronics,SKU000682,870.26,221,249,216694.74,Adult,461,25,196,9,FedEx,36.11,Supplier_C,China,13,708,50,85.2,Pass,35,Rail,Route_B,200.02
+Food,SKU000683,41.74,664,224,9349.76,Senior,89,4,106,4,UPS,78.84,Supplier_D,Brazil,10,981,54,479.41,Fail,46,Road,Route_A,770.32
+Clothing,SKU000684,793.72,55,18,14286.96,Senior,102,28,193,5,FedEx,59.61,Supplier_B,Brazil,4,750,13,211.04,Pass,15,Road,Route_A,386.32
+Clothing,SKU000685,732.4,500,32,23436.8,Senior,75,28,65,5,DHL,99.66,Supplier_A,Germany,25,732,7,397.88,Pass,21,Sea,Route_A,626.07
+Automotive,SKU000686,738.54,630,46,33972.84,Adult,996,5,161,9,FedEx,86.99,Supplier_D,China,7,489,37,251.06,Fail,36,Rail,Route_C,370.82
+Clothing,SKU000687,911.69,460,296,269860.24,Senior,280,28,186,11,DHL,78.0,Supplier_D,China,17,104,34,118.53,Fail,21,Air,Route_D,413.06
+Automotive,SKU000688,64.36,395,80,5148.8,Adult,951,18,155,12,FedEx,40.14,Supplier_D,India,16,77,58,153.9,Pass,8,Sea,Route_D,256.35
+Clothing,SKU000689,863.59,184,164,141628.76,Adult,962,26,57,6,Local Courier,44.36,Supplier_D,India,24,791,17,247.31,Fail,37,Rail,Route_C,420.93
+Furniture,SKU000690,476.82,14,186,88688.52,Adult,303,13,113,8,DHL,94.15,Supplier_A,USA,26,859,35,78.81,Fail,27,Sea,Route_C,244.45
+Clothing,SKU000691,690.02,150,48,33120.96,Senior,470,15,30,9,DHL,89.88,Supplier_D,Brazil,14,337,12,415.15,Pass,31,Rail,Route_D,544.91
+Food,SKU000692,664.72,817,404,268546.88,Adult,248,15,94,10,UPS,29.08,Supplier_C,China,20,874,28,178.83,Fail,19,Road,Route_B,296.15
+Electronics,SKU000693,726.0,922,407,295482.0,Adult,841,2,24,6,Local Courier,68.36,Supplier_D,Brazil,13,882,39,132.33,Fail,45,Air,Route_B,381.24
+Food,SKU000694,75.96,353,427,32434.92,Senior,161,21,31,7,UPS,84.0,Supplier_D,India,7,348,54,467.6,Pass,16,Road,Route_B,779.13
+Electronics,SKU000695,562.65,418,416,234062.4,Adult,656,10,111,13,FedEx,50.53,Supplier_D,USA,17,14,24,344.19,Pass,49,Air,Route_A,498.57
+Furniture,SKU000696,257.74,634,295,76033.3,Senior,158,14,73,6,DHL,40.5,Supplier_C,India,4,560,57,179.8,Pass,21,Rail,Route_A,281.38
+Automotive,SKU000697,928.53,20,443,411338.79,Adult,605,10,154,11,Local Courier,8.06,Supplier_C,India,8,887,34,319.81,Pass,15,Air,Route_A,458.75
+Furniture,SKU000698,893.87,831,219,195757.53,Adult,620,1,26,12,UPS,24.22,Supplier_C,Brazil,1,724,30,149.72,Pass,7,Sea,Route_A,330.29
+Furniture,SKU000699,993.29,301,321,318846.09,Youth,418,7,51,4,DHL,26.37,Supplier_D,Brazil,20,179,5,287.9,Pass,36,Rail,Route_D,545.86
+Electronics,SKU000700,145.55,388,378,55017.9,Youth,657,28,183,5,FedEx,47.52,Supplier_D,Germany,15,173,13,392.09,Fail,21,Rail,Route_A,602.37
+Food,SKU000701,745.48,853,483,360066.84,Senior,438,7,162,11,UPS,89.94,Supplier_C,USA,2,234,16,469.44,Pass,14,Rail,Route_C,803.52
+Furniture,SKU000702,769.26,957,182,140005.32,Youth,207,8,39,4,Local Courier,63.17,Supplier_D,India,9,283,46,363.76,Fail,32,Road,Route_B,557.79
+Clothing,SKU000703,272.84,327,497,135601.48,Youth,406,25,190,6,Local Courier,27.91,Supplier_B,India,23,105,35,100.71,Pass,33,Air,Route_B,420.53
+Clothing,SKU000704,270.25,806,147,39726.75,Youth,17,6,187,5,Local Courier,32.06,Supplier_D,Germany,2,865,16,31.64,Pass,21,Rail,Route_C,254.96
+Electronics,SKU000705,82.24,27,13,1069.12,Senior,721,24,169,7,Local Courier,18.82,Supplier_A,India,12,260,57,421.92,Fail,23,Rail,Route_B,455.25
+Automotive,SKU000706,571.49,171,344,196592.56,Youth,860,20,78,12,FedEx,34.21,Supplier_C,USA,20,708,21,158.23,Fail,38,Road,Route_A,467.8
+Furniture,SKU000707,287.41,400,52,14945.32,Youth,760,3,52,13,UPS,51.54,Supplier_B,India,19,560,22,278.61,Pass,48,Rail,Route_C,414.87
+Electronics,SKU000708,351.12,456,64,22471.68,Youth,197,15,179,5,UPS,88.0,Supplier_B,China,11,104,38,241.68,Fail,1,Road,Route_D,345.83
+Furniture,SKU000709,475.8,818,364,173191.2,Senior,35,25,105,13,FedEx,28.79,Supplier_A,USA,4,754,8,447.71,Fail,47,Air,Route_C,583.09
+Furniture,SKU000710,746.19,98,85,63426.15,Senior,361,16,197,4,DHL,68.38,Supplier_D,Germany,16,231,47,137.52,Fail,20,Rail,Route_C,423.7
+Automotive,SKU000711,852.7,805,303,258368.1,Youth,740,20,161,13,FedEx,16.27,Supplier_C,China,3,357,56,293.79,Pass,44,Rail,Route_B,582.9
+Food,SKU000712,634.66,275,2,1269.32,Youth,292,8,27,11,UPS,72.15,Supplier_B,India,13,428,19,399.4,Pass,17,Rail,Route_A,537.73
+Food,SKU000713,26.75,658,391,10459.25,Adult,920,9,165,11,DHL,56.88,Supplier_A,China,18,597,33,122.72,Fail,43,Sea,Route_B,327.5
+Furniture,SKU000714,935.87,592,386,361245.82,Youth,838,16,45,1,UPS,27.39,Supplier_B,India,3,236,37,449.37,Pass,25,Sea,Route_D,540.2
+Electronics,SKU000715,456.82,666,220,100500.4,Adult,474,20,49,10,DHL,63.1,Supplier_A,India,16,570,15,393.97,Pass,16,Sea,Route_D,675.59
+Furniture,SKU000716,670.54,414,417,279615.18,Adult,266,13,12,6,FedEx,15.27,Supplier_A,Germany,23,36,17,225.38,Fail,27,Sea,Route_B,279.26
+Clothing,SKU000717,847.17,833,224,189766.08,Youth,589,9,82,3,Local Courier,81.58,Supplier_C,Brazil,26,492,12,154.05,Fail,8,Air,Route_A,352.35
+Food,SKU000718,200.87,244,309,62068.83,Senior,32,23,77,6,DHL,72.38,Supplier_A,USA,6,122,39,275.41,Fail,25,Air,Route_D,496.37
+Clothing,SKU000719,307.68,850,244,75073.92,Senior,619,15,25,2,FedEx,87.88,Supplier_B,India,20,343,30,361.79,Fail,37,Sea,Route_B,627.86
+Clothing,SKU000720,968.83,71,57,55223.31,Adult,286,2,112,4,DHL,71.96,Supplier_C,India,27,974,40,454.44,Pass,24,Road,Route_A,662.44
+Furniture,SKU000721,788.32,742,282,222306.24,Senior,487,1,161,14,FedEx,78.09,Supplier_B,USA,28,462,36,95.22,Fail,15,Rail,Route_A,398.35
+Furniture,SKU000722,371.38,558,97,36023.86,Senior,525,2,157,4,FedEx,57.72,Supplier_C,India,2,657,35,107.8,Fail,9,Rail,Route_B,213.57
+Automotive,SKU000723,863.46,699,21,18132.66,Senior,4,7,117,2,DHL,6.83,Supplier_D,India,20,226,10,416.1,Pass,40,Air,Route_D,474.32
+Furniture,SKU000724,429.09,954,224,96116.16,Youth,929,11,95,2,UPS,32.25,Supplier_D,Germany,18,40,47,485.24,Pass,46,Road,Route_D,704.01
+Clothing,SKU000725,950.84,539,193,183512.12,Adult,22,15,164,11,FedEx,32.42,Supplier_C,Germany,4,202,30,470.23,Pass,40,Sea,Route_B,752.09
+Food,SKU000726,352.65,122,187,65945.55,Youth,335,25,11,13,FedEx,84.67,Supplier_B,Germany,7,538,43,69.72,Fail,38,Air,Route_D,407.33
+Furniture,SKU000727,931.75,966,59,54973.25,Senior,472,24,174,9,UPS,86.03,Supplier_A,China,12,87,51,486.97,Pass,38,Air,Route_B,660.33
+Automotive,SKU000728,816.28,648,482,393446.96,Senior,972,5,142,5,DHL,30.6,Supplier_D,Germany,23,111,40,89.53,Pass,31,Road,Route_C,298.77
+Furniture,SKU000729,528.8,309,50,26440.0,Senior,345,17,118,12,UPS,64.2,Supplier_C,India,25,147,33,423.47,Pass,6,Air,Route_C,695.64
+Food,SKU000730,252.34,553,94,23719.96,Youth,665,18,42,3,Local Courier,62.62,Supplier_A,India,16,357,3,69.79,Fail,26,Road,Route_B,384.82
+Food,SKU000731,533.34,754,173,92267.82,Adult,568,9,151,12,DHL,48.94,Supplier_D,Brazil,9,567,53,308.66,Fail,24,Sea,Route_A,596.62
+Electronics,SKU000732,333.71,235,73,24360.83,Adult,923,13,26,12,Local Courier,79.12,Supplier_C,Germany,6,196,11,178.45,Pass,29,Sea,Route_C,361.04
+Food,SKU000733,586.73,293,12,7040.76,Senior,913,20,29,6,Local Courier,72.84,Supplier_A,USA,9,499,18,436.43,Pass,36,Rail,Route_B,531.78
+Furniture,SKU000734,827.05,254,496,410216.8,Senior,916,23,137,6,UPS,75.11,Supplier_A,India,19,830,23,388.29,Pass,26,Road,Route_D,735.96
+Clothing,SKU000735,514.79,147,27,13899.33,Senior,350,26,159,6,FedEx,72.45,Supplier_A,USA,9,393,15,29.61,Pass,21,Rail,Route_D,277.36
+Furniture,SKU000736,633.71,631,142,89986.82,Adult,235,16,198,4,UPS,48.69,Supplier_A,India,7,520,9,112.16,Fail,16,Rail,Route_A,236.06
+Food,SKU000737,482.39,178,300,144717.0,Youth,418,26,185,9,FedEx,12.13,Supplier_A,Germany,22,732,30,449.91,Fail,35,Sea,Route_B,704.82
+Clothing,SKU000738,479.18,974,429,205568.22,Adult,42,29,95,14,FedEx,25.01,Supplier_C,Brazil,15,575,19,475.45,Pass,8,Air,Route_A,607.77
+Clothing,SKU000739,395.65,344,308,121860.2,Senior,195,14,167,10,Local Courier,42.73,Supplier_D,India,15,263,58,121.85,Pass,21,Sea,Route_B,438.84
+Automotive,SKU000740,216.24,257,210,45410.4,Youth,104,22,155,9,Local Courier,60.02,Supplier_C,Germany,1,818,29,316.3,Pass,7,Air,Route_D,503.82
+Clothing,SKU000741,533.25,826,342,182371.5,Youth,929,7,123,10,UPS,12.05,Supplier_A,India,5,111,52,447.9,Fail,14,Sea,Route_D,715.78
+Clothing,SKU000742,451.65,623,218,98459.7,Youth,538,9,71,10,Local Courier,84.09,Supplier_B,USA,22,23,7,363.11,Fail,8,Road,Route_D,668.97
+Food,SKU000743,212.55,299,84,17854.2,Senior,295,7,198,9,DHL,26.16,Supplier_C,Brazil,7,342,49,379.31,Pass,47,Sea,Route_B,542.24
+Food,SKU000744,461.36,873,113,52133.68,Adult,705,27,14,7,DHL,85.44,Supplier_A,India,28,823,28,168.11,Fail,24,Rail,Route_B,551.2
+Automotive,SKU000745,32.14,658,387,12438.18,Senior,365,2,177,8,FedEx,20.75,Supplier_C,Germany,9,230,50,491.38,Fail,24,Sea,Route_D,550.04
+Clothing,SKU000746,47.18,845,206,9719.08,Adult,192,10,189,4,FedEx,95.27,Supplier_B,Germany,24,290,28,297.67,Pass,39,Air,Route_C,509.01
+Furniture,SKU000747,981.1,369,71,69658.1,Youth,440,19,13,8,UPS,39.59,Supplier_D,Germany,17,677,13,429.14,Fail,26,Rail,Route_A,698.13
+Food,SKU000748,236.7,358,264,62488.8,Youth,148,25,42,10,FedEx,12.52,Supplier_D,Brazil,16,449,17,335.11,Fail,25,Air,Route_A,362.98
+Electronics,SKU000749,753.02,103,53,39910.06,Youth,688,19,124,7,DHL,9.28,Supplier_A,Brazil,25,838,26,109.3,Fail,31,Air,Route_D,399.6
+Automotive,SKU000750,701.33,271,293,205489.69,Youth,299,10,46,2,Local Courier,5.21,Supplier_A,Germany,9,459,11,446.6,Pass,21,Sea,Route_B,540.11
+Electronics,SKU000751,227.79,572,84,19134.36,Youth,679,11,129,5,FedEx,90.26,Supplier_A,China,22,615,46,434.14,Pass,48,Sea,Route_B,682.03
+Clothing,SKU000752,416.7,542,160,66672.0,Senior,619,16,166,3,FedEx,11.35,Supplier_D,Brazil,11,506,25,472.32,Pass,34,Sea,Route_A,779.7
+Food,SKU000753,708.56,617,203,143837.68,Adult,515,18,51,4,Local Courier,65.37,Supplier_B,USA,16,154,38,94.83,Pass,3,Air,Route_C,379.65
+Furniture,SKU000754,192.41,804,38,7311.58,Youth,497,14,16,14,DHL,54.8,Supplier_C,Brazil,15,436,8,129.89,Fail,39,Air,Route_D,229.96
+Clothing,SKU000755,869.94,753,115,100043.1,Adult,302,14,31,2,DHL,57.25,Supplier_A,Brazil,11,744,5,66.64,Fail,28,Road,Route_A,172.27
+Electronics,SKU000756,711.64,203,352,250497.28,Youth,951,17,146,13,Local Courier,53.53,Supplier_B,China,26,530,16,287.25,Pass,16,Road,Route_D,470.04
+Food,SKU000757,746.89,492,69,51535.41,Senior,17,29,180,6,Local Courier,33.89,Supplier_D,Germany,12,563,19,235.87,Fail,3,Air,Route_B,437.45
+Food,SKU000758,734.29,32,189,138780.81,Youth,752,10,82,3,UPS,21.64,Supplier_A,Germany,24,79,41,351.52,Fail,22,Rail,Route_D,627.57
+Automotive,SKU000759,499.81,956,260,129950.6,Senior,438,11,13,14,Local Courier,44.12,Supplier_D,USA,18,115,44,247.43,Fail,17,Sea,Route_C,421.76
+Clothing,SKU000760,90.68,30,428,38811.04,Youth,659,17,114,3,UPS,31.12,Supplier_B,USA,6,227,51,364.06,Fail,19,Road,Route_C,577.71
+Food,SKU000761,216.8,751,315,68292.0,Adult,547,13,42,5,FedEx,44.98,Supplier_A,Germany,23,370,11,485.24,Pass,1,Road,Route_C,556.48
+Food,SKU000762,67.55,223,419,28303.45,Youth,211,28,153,11,UPS,91.06,Supplier_D,USA,27,709,10,491.21,Fail,45,Sea,Route_D,693.79
+Clothing,SKU000763,664.39,689,333,221241.87,Adult,677,23,28,10,FedEx,54.75,Supplier_C,USA,22,939,19,252.98,Pass,23,Rail,Route_D,420.36
+Clothing,SKU000764,12.64,419,250,3160.0,Adult,648,21,64,12,DHL,94.06,Supplier_B,India,27,186,57,373.6,Pass,4,Sea,Route_A,610.46
+Furniture,SKU000765,79.53,782,8,636.24,Youth,82,7,134,11,UPS,85.68,Supplier_A,India,17,490,19,250.53,Pass,30,Road,Route_C,598.63
+Food,SKU000766,149.18,697,87,12978.66,Youth,853,18,121,7,FedEx,88.31,Supplier_A,India,29,352,10,344.51,Pass,46,Road,Route_B,546.35
+Clothing,SKU000767,60.02,835,132,7922.64,Youth,590,25,97,6,UPS,91.15,Supplier_C,India,1,295,19,252.55,Pass,25,Rail,Route_D,487.19
+Food,SKU000768,800.78,986,220,176171.6,Adult,698,10,52,13,Local Courier,30.4,Supplier_A,China,7,41,57,322.62,Fail,36,Air,Route_B,516.69
+Automotive,SKU000769,412.26,209,264,108836.64,Senior,841,4,151,8,DHL,77.91,Supplier_B,USA,7,465,28,379.73,Fail,21,Road,Route_A,624.05
+Furniture,SKU000770,654.68,624,498,326030.64,Youth,451,12,83,2,FedEx,9.67,Supplier_B,India,2,420,19,180.68,Pass,6,Sea,Route_A,348.04
+Automotive,SKU000771,820.97,982,492,403917.24,Adult,35,21,3,2,UPS,19.81,Supplier_D,USA,13,903,41,232.09,Fail,13,Sea,Route_C,408.75
+Furniture,SKU000772,475.84,574,307,146082.88,Adult,911,20,152,6,UPS,96.01,Supplier_A,Germany,15,669,3,302.49,Pass,2,Rail,Route_B,411.7
+Automotive,SKU000773,898.79,139,432,388277.28,Youth,299,13,152,12,DHL,65.95,Supplier_D,Brazil,5,888,36,120.55,Pass,46,Rail,Route_C,205.32
+Electronics,SKU000774,649.79,75,435,282658.65,Adult,589,6,65,6,FedEx,6.73,Supplier_D,Germany,3,426,6,366.78,Fail,19,Air,Route_B,625.82
+Food,SKU000775,263.43,624,90,23708.7,Adult,127,14,165,7,Local Courier,70.38,Supplier_A,China,9,172,51,493.27,Fail,30,Road,Route_A,796.08
+Automotive,SKU000776,32.08,394,276,8854.08,Senior,924,18,45,4,DHL,75.25,Supplier_D,India,3,864,10,228.1,Fail,37,Sea,Route_B,382.83
+Electronics,SKU000777,71.06,343,213,15135.78,Senior,502,12,10,14,FedEx,11.17,Supplier_B,India,29,351,11,320.45,Fail,15,Air,Route_A,462.51
+Clothing,SKU000778,40.48,7,403,16313.44,Senior,366,16,158,10,FedEx,23.95,Supplier_C,USA,26,446,44,324.23,Pass,47,Rail,Route_A,523.21
+Clothing,SKU000779,626.33,23,476,298133.08,Senior,785,20,156,13,DHL,30.19,Supplier_B,USA,22,850,46,420.92,Pass,30,Sea,Route_C,555.97
+Food,SKU000780,263.48,337,349,91954.52,Adult,436,23,109,11,DHL,7.36,Supplier_A,Brazil,18,936,31,204.21,Pass,16,Air,Route_B,262.62
+Automotive,SKU000781,110.91,199,343,38042.13,Senior,613,29,151,10,UPS,91.94,Supplier_A,USA,7,541,59,218.48,Pass,2,Road,Route_C,443.26
+Furniture,SKU000782,466.79,573,384,179247.36,Youth,648,28,38,11,DHL,88.24,Supplier_A,Germany,14,454,38,242.0,Pass,10,Road,Route_A,421.28
+Electronics,SKU000783,898.07,927,248,222721.36,Senior,760,8,69,14,UPS,5.1,Supplier_D,USA,19,492,59,452.32,Pass,29,Road,Route_D,632.79
+Automotive,SKU000784,895.96,121,155,138873.8,Senior,367,23,155,13,DHL,35.77,Supplier_C,Germany,15,924,35,325.53,Pass,49,Sea,Route_B,626.95
+Clothing,SKU000785,252.86,422,276,69789.36,Adult,49,15,52,6,UPS,89.8,Supplier_B,Brazil,21,66,40,324.19,Pass,42,Sea,Route_C,488.45
+Electronics,SKU000786,261.5,513,255,66682.5,Adult,31,4,130,8,FedEx,48.52,Supplier_C,India,25,561,8,83.28,Fail,45,Air,Route_C,334.46
+Electronics,SKU000787,117.08,657,223,26108.84,Senior,112,20,143,5,UPS,33.25,Supplier_A,China,17,242,31,48.11,Pass,36,Air,Route_A,132.7
+Furniture,SKU000788,709.8,896,243,172481.4,Adult,111,29,132,13,DHL,47.05,Supplier_A,India,18,858,8,75.03,Fail,17,Road,Route_C,374.79
+Food,SKU000789,409.49,690,266,108924.34,Youth,282,3,12,14,DHL,21.14,Supplier_A,Brazil,22,677,1,203.87,Fail,48,Rail,Route_D,487.78
+Clothing,SKU000790,410.04,246,91,37313.64,Adult,593,4,22,3,UPS,80.93,Supplier_C,USA,14,944,1,84.03,Pass,48,Sea,Route_D,207.02
+Food,SKU000791,933.63,48,294,274487.22,Adult,45,3,29,12,Local Courier,11.19,Supplier_B,India,2,770,59,228.42,Pass,9,Sea,Route_B,288.83
+Clothing,SKU000792,691.74,914,53,36662.22,Youth,971,10,95,13,DHL,38.23,Supplier_B,India,23,399,26,170.4,Pass,22,Rail,Route_A,392.09
+Furniture,SKU000793,550.03,995,121,66553.63,Senior,36,26,5,7,FedEx,97.2,Supplier_A,USA,20,10,26,223.79,Fail,37,Rail,Route_B,573.08
+Furniture,SKU000794,107.78,377,401,43219.78,Youth,258,15,85,10,DHL,13.35,Supplier_B,Germany,20,262,2,347.88,Pass,39,Air,Route_A,539.58
+Electronics,SKU000795,676.97,726,324,219338.28,Youth,977,17,65,6,Local Courier,40.14,Supplier_C,China,16,404,54,235.51,Pass,26,Sea,Route_C,381.34
+Automotive,SKU000796,306.35,198,39,11947.65,Youth,759,3,79,13,FedEx,47.17,Supplier_A,China,23,551,9,252.42,Pass,39,Sea,Route_D,550.77
+Food,SKU000797,370.65,166,28,10378.2,Youth,543,9,156,10,UPS,34.18,Supplier_A,Brazil,23,333,55,454.44,Fail,15,Sea,Route_D,750.73
+Automotive,SKU000798,407.61,809,116,47282.76,Youth,976,7,156,6,DHL,25.47,Supplier_D,USA,15,804,28,499.31,Pass,45,Air,Route_C,660.37
+Automotive,SKU000799,546.78,339,132,72174.96,Youth,505,21,157,7,DHL,43.26,Supplier_B,Brazil,16,683,10,184.85,Pass,11,Sea,Route_A,354.37
+Furniture,SKU000800,494.81,371,402,198913.62,Senior,35,15,182,6,Local Courier,30.72,Supplier_B,USA,26,763,39,499.68,Pass,42,Road,Route_B,629.82
+Food,SKU000801,931.82,284,247,230159.54,Senior,420,17,45,2,FedEx,41.25,Supplier_A,China,26,446,40,375.22,Pass,14,Rail,Route_A,608.5
+Furniture,SKU000802,208.07,757,266,55346.62,Adult,771,12,167,4,Local Courier,12.95,Supplier_D,China,25,804,7,452.59,Fail,46,Rail,Route_A,512.11
+Electronics,SKU000803,308.58,102,409,126209.22,Senior,422,9,45,4,FedEx,53.38,Supplier_D,USA,15,37,50,473.62,Pass,19,Rail,Route_D,695.98
+Food,SKU000804,850.1,298,185,157268.5,Youth,41,3,129,12,UPS,37.05,Supplier_C,Brazil,14,58,31,78.96,Pass,16,Rail,Route_C,150.56
+Food,SKU000805,293.79,373,131,38486.49,Adult,930,28,186,14,FedEx,90.91,Supplier_C,Brazil,3,242,47,81.34,Pass,13,Road,Route_A,457.15
+Electronics,SKU000806,786.6,580,152,119563.2,Senior,913,10,30,6,UPS,55.19,Supplier_A,USA,11,379,34,481.5,Pass,12,Rail,Route_C,639.75
+Food,SKU000807,639.52,415,243,155403.36,Adult,996,25,160,3,FedEx,20.87,Supplier_D,China,23,40,33,36.03,Pass,24,Rail,Route_D,178.76
+Electronics,SKU000808,59.42,675,423,25134.66,Adult,135,10,75,6,DHL,59.43,Supplier_B,Brazil,29,460,57,240.02,Fail,27,Air,Route_B,389.79
+Clothing,SKU000809,406.65,622,32,13012.8,Senior,870,10,164,9,Local Courier,83.13,Supplier_B,Germany,25,330,19,262.23,Fail,44,Road,Route_D,612.16
+Furniture,SKU000810,183.25,372,452,82829.0,Youth,910,28,159,5,Local Courier,45.79,Supplier_C,China,9,942,45,46.1,Fail,25,Sea,Route_C,150.76
+Electronics,SKU000811,698.84,730,209,146057.56,Youth,184,17,178,2,FedEx,70.37,Supplier_B,Germany,17,259,34,30.16,Fail,24,Air,Route_B,208.17
+Electronics,SKU000812,888.12,357,351,311730.12,Adult,171,25,137,7,FedEx,52.74,Supplier_D,China,25,549,16,150.17,Pass,11,Rail,Route_B,487.71
+Furniture,SKU000813,886.27,282,471,417433.17,Adult,852,12,163,1,UPS,36.81,Supplier_B,China,23,399,30,242.85,Fail,12,Rail,Route_D,558.54
+Food,SKU000814,996.77,781,407,405685.39,Adult,623,11,185,13,DHL,29.31,Supplier_A,China,2,117,29,114.47,Pass,3,Rail,Route_B,158.39
+Automotive,SKU000815,755.73,794,476,359727.48,Senior,474,10,129,6,UPS,51.88,Supplier_B,India,21,725,21,294.63,Fail,20,Road,Route_D,521.65
+Furniture,SKU000816,281.71,955,116,32678.36,Senior,816,1,166,3,Local Courier,66.22,Supplier_A,USA,21,598,15,362.75,Fail,38,Rail,Route_C,523.83
+Electronics,SKU000817,123.15,454,196,24137.4,Youth,704,16,146,6,UPS,8.48,Supplier_C,China,9,964,45,226.07,Pass,42,Air,Route_C,463.35
+Furniture,SKU000818,256.2,910,359,91975.8,Youth,362,5,80,10,FedEx,47.51,Supplier_B,Germany,8,239,10,337.84,Fail,4,Rail,Route_D,600.29
+Food,SKU000819,168.5,603,214,36059.0,Youth,228,24,108,1,Local Courier,69.42,Supplier_D,India,9,877,49,162.12,Pass,35,Sea,Route_C,404.41
+Clothing,SKU000820,191.06,985,195,37256.7,Youth,195,17,94,8,UPS,47.71,Supplier_B,Brazil,4,934,29,384.34,Pass,26,Air,Route_D,461.75
+Food,SKU000821,39.89,943,372,14839.08,Senior,833,13,168,9,DHL,96.86,Supplier_C,India,16,100,48,164.09,Fail,37,Road,Route_D,490.32
+Clothing,SKU000822,910.42,541,183,166606.86,Adult,617,18,74,7,FedEx,82.7,Supplier_B,Brazil,1,46,18,159.43,Pass,24,Rail,Route_D,350.65
+Furniture,SKU000823,619.77,83,145,89866.65,Senior,866,6,121,8,UPS,89.24,Supplier_D,Brazil,26,692,15,341.92,Fail,12,Rail,Route_D,725.95
+Electronics,SKU000824,568.7,449,459,261033.3,Adult,543,13,161,8,Local Courier,80.26,Supplier_C,India,24,279,29,383.9,Fail,20,Sea,Route_B,738.24
+Food,SKU000825,987.04,442,67,66131.68,Youth,864,15,128,1,FedEx,50.05,Supplier_A,India,26,169,44,244.57,Fail,12,Rail,Route_C,314.26
+Clothing,SKU000826,127.68,801,9,1149.12,Senior,852,24,192,9,UPS,15.55,Supplier_A,USA,21,188,13,137.04,Pass,3,Rail,Route_C,248.97
+Automotive,SKU000827,694.9,683,26,18067.4,Adult,294,19,179,3,Local Courier,70.73,Supplier_D,Brazil,24,158,46,338.27,Fail,28,Air,Route_C,571.76
+Automotive,SKU000828,211.12,47,304,64180.48,Senior,267,23,34,14,DHL,63.5,Supplier_B,Brazil,25,958,4,82.56,Fail,29,Air,Route_B,189.35
+Furniture,SKU000829,455.94,216,334,152283.96,Youth,671,24,152,7,DHL,7.0,Supplier_B,Germany,16,325,36,243.62,Fail,41,Air,Route_C,329.85
+Automotive,SKU000830,891.49,637,282,251400.18,Senior,360,8,187,13,FedEx,13.63,Supplier_D,Brazil,22,466,48,81.89,Pass,42,Rail,Route_B,175.01
+Automotive,SKU000831,697.41,351,418,291517.38,Senior,65,12,91,5,DHL,85.27,Supplier_C,USA,4,187,21,178.04,Fail,43,Road,Route_D,298.82
+Electronics,SKU000832,109.03,643,177,19298.31,Senior,394,17,108,2,FedEx,47.16,Supplier_A,Brazil,20,669,21,138.13,Pass,27,Air,Route_C,392.26
+Furniture,SKU000833,13.71,964,276,3783.96,Youth,6,28,4,7,DHL,59.42,Supplier_C,Brazil,15,960,34,212.73,Pass,47,Road,Route_D,406.59
+Food,SKU000834,967.73,934,320,309673.6,Senior,900,1,143,10,UPS,34.2,Supplier_D,USA,9,751,42,470.52,Fail,4,Road,Route_C,606.63
+Electronics,SKU000835,124.14,0,1,124.14,Senior,904,23,107,13,FedEx,36.27,Supplier_B,China,16,639,53,445.24,Pass,43,Road,Route_B,737.32
+Electronics,SKU000836,69.84,253,66,4609.44,Youth,939,15,37,11,FedEx,58.69,Supplier_D,Germany,12,12,3,234.99,Fail,31,Road,Route_B,393.37
+Furniture,SKU000837,204.82,941,32,6554.24,Senior,483,17,3,9,FedEx,38.98,Supplier_A,China,3,871,10,425.31,Fail,8,Sea,Route_C,605.75
+Clothing,SKU000838,409.55,981,444,181840.2,Youth,418,2,73,3,UPS,46.52,Supplier_A,China,11,780,3,79.46,Fail,37,Road,Route_A,299.67
+Furniture,SKU000839,972.76,662,301,292800.76,Adult,753,8,73,13,Local Courier,44.43,Supplier_B,China,17,903,17,91.57,Pass,49,Rail,Route_B,423.77
+Automotive,SKU000840,809.48,776,92,74472.16,Adult,773,19,119,3,FedEx,64.61,Supplier_A,Germany,5,25,11,291.77,Fail,16,Rail,Route_B,543.9
+Clothing,SKU000841,662.81,818,277,183598.37,Senior,443,2,36,14,DHL,16.27,Supplier_C,Brazil,10,257,32,33.91,Fail,46,Rail,Route_C,92.91
+Furniture,SKU000842,710.03,905,150,106504.5,Adult,813,27,118,11,FedEx,99.58,Supplier_A,USA,19,615,24,56.78,Fail,34,Rail,Route_B,303.54
+Food,SKU000843,583.48,184,83,48428.84,Adult,577,8,123,6,UPS,68.68,Supplier_C,India,10,301,1,242.49,Fail,2,Air,Route_A,499.05
+Automotive,SKU000844,591.48,344,140,82807.2,Adult,319,17,72,1,DHL,68.67,Supplier_D,USA,8,533,7,104.08,Pass,46,Road,Route_B,320.15
+Clothing,SKU000845,600.18,521,457,274282.26,Adult,369,1,135,3,FedEx,35.78,Supplier_D,Brazil,4,525,16,269.33,Fail,4,Rail,Route_A,542.08
+Electronics,SKU000846,283.95,473,434,123234.3,Senior,588,12,127,7,UPS,39.68,Supplier_A,India,21,510,22,442.12,Pass,36,Air,Route_C,503.18
+Automotive,SKU000847,716.98,326,29,20792.42,Youth,505,6,177,6,DHL,65.72,Supplier_A,India,4,840,37,413.98,Pass,36,Rail,Route_A,506.81
+Automotive,SKU000848,682.71,871,136,92848.56,Youth,246,23,137,2,UPS,52.74,Supplier_D,Germany,20,625,31,104.3,Pass,29,Sea,Route_C,358.04
+Clothing,SKU000849,526.27,512,56,29471.12,Adult,440,6,190,9,FedEx,65.33,Supplier_B,USA,24,67,17,232.58,Pass,47,Rail,Route_D,450.34
+Furniture,SKU000850,91.53,99,209,19129.77,Youth,437,25,93,11,Local Courier,85.77,Supplier_D,Brazil,17,834,8,190.66,Fail,9,Road,Route_D,353.01
+Electronics,SKU000851,104.11,510,336,34980.96,Senior,384,19,191,9,UPS,93.09,Supplier_A,USA,7,277,45,63.48,Fail,31,Air,Route_D,199.46
+Food,SKU000852,329.44,208,182,59958.08,Youth,462,10,119,4,Local Courier,58.31,Supplier_A,India,1,321,10,276.08,Fail,46,Sea,Route_A,583.19
+Furniture,SKU000853,128.06,389,86,11013.16,Adult,672,7,152,9,UPS,20.92,Supplier_D,Germany,2,143,35,422.12,Fail,27,Road,Route_D,731.65
+Electronics,SKU000854,767.46,490,202,155026.92,Adult,633,29,117,10,FedEx,79.12,Supplier_C,China,15,273,27,182.71,Fail,18,Rail,Route_D,381.94
+Food,SKU000855,213.67,865,347,74143.49,Senior,83,9,96,4,DHL,61.0,Supplier_A,China,8,790,42,185.36,Pass,21,Sea,Route_B,437.8
+Automotive,SKU000856,381.3,918,400,152520.0,Senior,81,25,8,5,FedEx,25.48,Supplier_B,India,19,640,23,221.43,Fail,28,Road,Route_A,311.48
+Electronics,SKU000857,985.78,62,338,333193.64,Senior,225,7,19,13,DHL,13.68,Supplier_D,Brazil,23,211,1,105.55,Pass,49,Rail,Route_A,328.89
+Furniture,SKU000858,164.36,96,220,36159.2,Senior,181,25,42,2,UPS,5.54,Supplier_C,India,2,979,38,44.86,Fail,9,Air,Route_D,326.08
+Electronics,SKU000859,469.19,711,222,104160.18,Senior,225,24,97,9,DHL,46.01,Supplier_A,Germany,21,773,35,140.96,Pass,3,Air,Route_D,291.65
+Automotive,SKU000860,912.64,847,479,437154.56,Senior,38,2,121,12,UPS,87.51,Supplier_B,China,24,824,49,434.92,Fail,0,Air,Route_D,733.48
+Electronics,SKU000861,880.01,73,432,380164.32,Youth,710,29,12,8,DHL,29.78,Supplier_A,China,16,317,17,347.72,Pass,0,Road,Route_B,660.31
+Furniture,SKU000862,545.12,38,463,252390.56,Youth,179,12,83,12,Local Courier,11.81,Supplier_B,India,18,819,48,40.91,Pass,33,Rail,Route_A,125.72
+Automotive,SKU000863,783.16,959,125,97895.0,Senior,293,1,10,5,Local Courier,56.92,Supplier_A,China,11,792,24,356.47,Pass,49,Air,Route_D,694.74
+Clothing,SKU000864,430.12,701,217,93336.04,Adult,740,2,122,4,UPS,28.95,Supplier_A,USA,16,297,26,478.35,Fail,0,Road,Route_D,657.47
+Food,SKU000865,52.1,188,440,22924.0,Adult,607,27,20,4,FedEx,34.3,Supplier_A,China,14,131,29,440.89,Pass,26,Air,Route_C,711.89
+Electronics,SKU000866,990.21,722,342,338651.82,Senior,931,12,87,9,FedEx,79.24,Supplier_C,Brazil,29,95,18,227.4,Pass,18,Sea,Route_D,489.13
+Clothing,SKU000867,406.93,230,123,50052.39,Adult,401,16,130,4,Local Courier,40.56,Supplier_D,Germany,24,926,55,150.6,Fail,34,Sea,Route_A,226.77
+Food,SKU000868,585.96,817,130,76174.8,Youth,339,25,53,14,Local Courier,81.42,Supplier_C,India,11,958,39,119.4,Fail,47,Air,Route_C,308.24
+Automotive,SKU000869,708.35,893,16,11333.6,Senior,425,24,115,14,DHL,98.34,Supplier_A,Germany,21,703,39,339.39,Pass,13,Road,Route_A,725.13
+Furniture,SKU000870,80.69,762,85,6858.65,Youth,611,13,146,12,UPS,45.4,Supplier_C,Brazil,15,542,55,309.95,Pass,3,Air,Route_A,381.17
+Automotive,SKU000871,339.74,871,219,74403.06,Senior,684,15,84,13,UPS,34.77,Supplier_C,Brazil,22,892,32,91.73,Fail,29,Sea,Route_A,304.75
+Food,SKU000872,801.3,712,197,157856.1,Youth,114,29,26,6,FedEx,69.59,Supplier_C,Brazil,9,381,11,328.61,Pass,29,Road,Route_B,657.93
+Food,SKU000873,388.68,285,87,33815.16,Adult,693,5,113,6,FedEx,69.43,Supplier_B,USA,27,753,8,453.05,Fail,7,Road,Route_D,644.34
+Clothing,SKU000874,598.53,564,41,24539.73,Senior,932,16,137,12,Local Courier,40.09,Supplier_D,Germany,19,96,5,67.37,Fail,13,Rail,Route_C,283.3
+Clothing,SKU000875,948.44,913,171,162183.24,Adult,81,25,7,6,Local Courier,27.2,Supplier_D,India,1,504,51,255.03,Fail,2,Sea,Route_D,405.58
+Food,SKU000876,394.54,141,42,16570.68,Adult,435,27,43,3,Local Courier,41.63,Supplier_B,USA,28,650,49,274.56,Pass,39,Sea,Route_A,499.85
+Electronics,SKU000877,144.02,659,487,70137.74,Senior,803,10,36,6,UPS,88.04,Supplier_A,USA,5,969,37,366.09,Fail,18,Rail,Route_B,650.57
+Clothing,SKU000878,38.57,222,397,15312.29,Youth,732,24,149,9,DHL,31.46,Supplier_B,China,2,196,8,65.91,Fail,13,Air,Route_A,155.18
+Clothing,SKU000879,416.93,159,408,170107.44,Youth,630,24,181,1,Local Courier,13.1,Supplier_C,China,3,396,51,137.46,Pass,44,Road,Route_B,408.6
+Furniture,SKU000880,254.87,924,34,8665.58,Adult,467,6,189,11,DHL,30.29,Supplier_A,China,24,849,31,309.58,Pass,33,Rail,Route_C,543.85
+Automotive,SKU000881,587.04,244,357,209573.28,Adult,877,29,163,7,UPS,87.01,Supplier_A,USA,4,790,32,336.71,Pass,21,Road,Route_B,642.87
+Electronics,SKU000882,221.86,520,300,66558.0,Adult,227,9,143,14,DHL,61.2,Supplier_D,China,28,371,19,372.35,Pass,15,Road,Route_B,592.88
+Furniture,SKU000883,756.98,743,74,56016.52,Senior,570,28,46,6,UPS,24.19,Supplier_B,China,15,415,29,400.14,Fail,16,Road,Route_C,649.74
+Electronics,SKU000884,65.81,68,492,32378.52,Youth,440,3,117,3,FedEx,72.63,Supplier_B,USA,28,714,2,48.05,Fail,10,Rail,Route_C,293.16
+Clothing,SKU000885,564.02,526,471,265653.42,Youth,930,5,155,8,UPS,21.4,Supplier_B,Brazil,1,570,49,144.15,Pass,45,Sea,Route_B,311.29
+Electronics,SKU000886,100.4,622,174,17469.6,Youth,691,3,119,5,DHL,35.55,Supplier_D,USA,21,308,14,29.33,Fail,28,Rail,Route_B,106.98
+Food,SKU000887,332.14,947,285,94659.9,Senior,523,20,129,7,DHL,74.37,Supplier_C,China,11,71,17,163.35,Pass,2,Air,Route_B,405.16
+Automotive,SKU000888,382.39,375,363,138807.57,Adult,245,15,149,4,UPS,23.4,Supplier_D,Brazil,21,257,15,115.23,Pass,13,Road,Route_C,361.09
+Automotive,SKU000889,694.16,774,290,201306.4,Youth,972,19,118,1,DHL,32.81,Supplier_C,Germany,7,372,3,103.69,Fail,24,Air,Route_D,376.06
+Automotive,SKU000890,478.61,101,462,221117.82,Senior,53,27,102,5,Local Courier,10.02,Supplier_A,China,23,543,36,412.2,Pass,36,Road,Route_D,671.45
+Electronics,SKU000891,186.82,109,430,80332.6,Youth,398,12,186,6,FedEx,96.34,Supplier_D,India,26,151,44,224.94,Pass,18,Sea,Route_A,479.96
+Furniture,SKU000892,423.35,690,44,18627.4,Youth,571,10,49,3,DHL,57.88,Supplier_D,Germany,16,72,49,122.34,Pass,0,Road,Route_A,389.77
+Food,SKU000893,483.71,112,268,129634.28,Senior,106,6,102,7,UPS,54.08,Supplier_B,Germany,17,503,18,128.03,Fail,25,Road,Route_C,311.24
+Furniture,SKU000894,526.21,26,116,61040.36,Youth,952,1,161,10,Local Courier,43.0,Supplier_D,Germany,21,449,20,370.36,Fail,16,Road,Route_B,577.43
+Electronics,SKU000895,213.2,385,4,852.8,Youth,825,10,9,2,Local Courier,52.65,Supplier_B,Germany,17,107,49,435.97,Fail,49,Road,Route_D,729.09
+Furniture,SKU000896,978.67,206,220,215307.4,Adult,20,5,15,7,FedEx,45.41,Supplier_C,China,24,649,44,224.24,Pass,4,Air,Route_D,532.49
+Food,SKU000897,792.91,648,90,71361.9,Adult,495,10,62,10,UPS,79.7,Supplier_C,India,19,619,38,447.25,Fail,14,Air,Route_C,697.25
+Food,SKU000898,649.15,557,133,86336.95,Senior,727,20,47,11,Local Courier,45.51,Supplier_D,USA,25,174,55,470.95,Pass,27,Sea,Route_C,650.74
+Automotive,SKU000899,661.37,485,342,226188.54,Youth,558,12,121,9,FedEx,39.84,Supplier_D,India,9,51,53,318.42,Fail,44,Air,Route_D,387.09
+Electronics,SKU000900,94.52,250,228,21550.56,Senior,89,15,184,1,FedEx,7.98,Supplier_C,India,6,361,15,77.04,Fail,39,Rail,Route_D,185.47
+Furniture,SKU000901,188.82,941,404,76283.28,Youth,486,15,177,1,DHL,10.77,Supplier_B,Brazil,14,496,28,133.83,Pass,44,Rail,Route_B,278.17
+Clothing,SKU000902,169.24,722,277,46879.48,Senior,309,27,126,9,UPS,8.34,Supplier_B,India,2,441,57,100.84,Pass,43,Road,Route_B,330.26
+Clothing,SKU000903,547.78,18,246,134753.88,Adult,259,4,77,10,Local Courier,12.12,Supplier_A,China,3,116,20,72.93,Fail,21,Rail,Route_C,206.27
+Furniture,SKU000904,965.97,515,234,226036.98,Adult,268,12,21,9,DHL,99.5,Supplier_B,Germany,7,816,22,372.89,Pass,19,Rail,Route_A,544.98
+Furniture,SKU000905,586.3,597,330,193479.0,Senior,555,18,64,10,FedEx,75.92,Supplier_C,USA,23,586,53,288.78,Pass,37,Road,Route_A,557.8
+Electronics,SKU000906,330.01,259,455,150154.55,Senior,842,20,9,14,Local Courier,69.02,Supplier_D,Brazil,12,447,1,277.92,Pass,24,Sea,Route_B,485.74
+Furniture,SKU000907,981.52,949,174,170784.48,Adult,25,19,108,12,UPS,19.3,Supplier_C,India,21,937,54,463.08,Fail,25,Road,Route_A,656.23
+Furniture,SKU000908,202.38,414,384,77713.92,Youth,404,17,120,9,DHL,97.59,Supplier_D,China,28,434,36,131.89,Pass,30,Road,Route_B,463.69
+Furniture,SKU000909,277.71,345,195,54153.45,Adult,398,14,176,13,UPS,84.74,Supplier_B,Germany,18,605,54,473.35,Fail,48,Road,Route_D,647.24
+Clothing,SKU000910,260.47,872,20,5209.4,Youth,167,16,24,13,UPS,21.13,Supplier_A,India,18,706,20,71.03,Fail,14,Air,Route_D,365.12
+Automotive,SKU000911,569.9,368,129,73517.1,Youth,525,29,131,14,Local Courier,41.79,Supplier_A,China,13,740,9,456.34,Fail,35,Sea,Route_D,789.29
+Electronics,SKU000912,688.01,558,311,213971.11,Youth,893,7,52,2,UPS,67.21,Supplier_B,India,23,21,26,40.83,Fail,29,Sea,Route_B,137.3
+Furniture,SKU000913,270.59,620,225,60882.75,Senior,140,1,134,7,Local Courier,99.53,Supplier_B,Germany,15,948,34,470.15,Fail,22,Rail,Route_A,580.92
+Clothing,SKU000914,925.32,821,483,446929.56,Adult,218,10,134,8,FedEx,9.3,Supplier_D,India,25,112,54,20.9,Fail,39,Road,Route_C,141.89
+Clothing,SKU000915,108.07,603,245,26477.15,Adult,12,18,119,11,DHL,81.41,Supplier_C,Brazil,24,57,29,277.76,Fail,4,Road,Route_C,632.48
+Electronics,SKU000916,557.93,935,325,181327.25,Adult,236,29,5,13,FedEx,49.7,Supplier_B,USA,3,220,38,64.74,Fail,46,Sea,Route_C,137.76
+Electronics,SKU000917,312.67,783,294,91924.98,Senior,225,17,131,3,DHL,11.9,Supplier_A,Brazil,17,756,38,293.03,Pass,0,Road,Route_B,476.95
+Automotive,SKU000918,239.38,339,275,65829.5,Adult,538,25,137,9,Local Courier,64.67,Supplier_D,China,6,242,34,423.36,Pass,40,Road,Route_B,541.04
+Clothing,SKU000919,841.23,905,401,337333.23,Youth,155,24,19,1,Local Courier,71.14,Supplier_D,Germany,10,396,18,134.69,Pass,19,Sea,Route_A,250.22
+Electronics,SKU000920,438.02,144,450,197109.0,Youth,739,18,76,1,DHL,74.01,Supplier_A,Germany,14,46,17,119.58,Fail,39,Air,Route_C,329.16
+Food,SKU000921,441.91,391,125,55238.75,Senior,863,11,111,2,FedEx,21.13,Supplier_B,India,15,732,55,298.77,Fail,49,Rail,Route_C,470.17
+Food,SKU000922,194.55,30,264,51361.2,Adult,770,3,83,11,DHL,44.37,Supplier_B,India,14,798,30,113.42,Fail,17,Rail,Route_D,221.21
+Clothing,SKU000923,180.73,931,88,15904.24,Youth,893,29,166,11,DHL,44.77,Supplier_A,USA,26,724,5,428.09,Fail,13,Air,Route_B,753.23
+Clothing,SKU000924,722.46,50,397,286816.62,Senior,383,23,58,9,DHL,43.43,Supplier_D,USA,23,375,56,159.93,Fail,41,Air,Route_B,281.34
+Food,SKU000925,521.63,515,312,162748.56,Adult,961,29,171,14,Local Courier,69.41,Supplier_A,Brazil,28,640,21,443.62,Fail,20,Rail,Route_A,591.07
+Clothing,SKU000926,505.09,879,120,60610.8,Youth,553,9,89,10,DHL,46.17,Supplier_B,India,10,291,38,80.54,Pass,40,Road,Route_B,263.53
+Electronics,SKU000927,833.94,704,456,380276.64,Youth,476,26,77,8,Local Courier,22.36,Supplier_A,USA,10,518,5,169.4,Fail,10,Air,Route_B,349.63
+Furniture,SKU000928,64.79,353,265,17169.35,Youth,463,4,82,14,FedEx,69.54,Supplier_B,Brazil,27,571,53,291.41,Fail,16,Road,Route_C,497.47
+Clothing,SKU000929,727.39,986,404,293865.56,Adult,868,13,28,2,FedEx,26.92,Supplier_D,India,13,24,48,399.69,Fail,39,Rail,Route_A,608.1
+Clothing,SKU000930,592.6,526,442,261929.2,Youth,912,23,194,6,DHL,28.48,Supplier_C,Brazil,17,64,34,28.43,Fail,41,Sea,Route_B,246.48
+Furniture,SKU000931,499.14,831,17,8485.38,Youth,449,2,95,7,UPS,34.32,Supplier_B,USA,12,493,12,311.53,Pass,8,Sea,Route_A,409.55
+Food,SKU000932,486.26,387,295,143446.7,Senior,832,26,98,1,UPS,74.39,Supplier_B,India,19,609,21,217.12,Fail,45,Rail,Route_A,382.61
+Furniture,SKU000933,702.77,324,309,217155.93,Adult,680,19,175,13,Local Courier,92.14,Supplier_A,China,27,836,59,240.53,Pass,49,Air,Route_B,365.19
+Electronics,SKU000934,353.03,974,386,136269.58,Youth,647,21,150,14,DHL,24.47,Supplier_A,Germany,8,882,22,349.24,Fail,8,Air,Route_C,546.18
+Automotive,SKU000935,732.21,657,133,97383.93,Adult,142,10,154,5,Local Courier,91.73,Supplier_D,India,28,423,43,382.37,Fail,12,Road,Route_B,549.97
+Furniture,SKU000936,834.51,546,119,99306.69,Youth,893,3,78,5,UPS,56.64,Supplier_D,USA,18,226,12,272.37,Fail,3,Air,Route_B,423.7
+Clothing,SKU000937,448.05,791,174,77960.7,Youth,116,25,156,4,FedEx,49.24,Supplier_B,China,3,238,8,499.84,Pass,47,Road,Route_B,671.82
+Furniture,SKU000938,866.5,757,67,58055.5,Senior,328,7,110,5,FedEx,79.19,Supplier_C,USA,21,519,9,495.92,Fail,24,Air,Route_D,739.16
+Electronics,SKU000939,786.89,871,488,384002.32,Senior,323,2,110,13,FedEx,40.23,Supplier_B,Germany,28,118,39,360.3,Fail,37,Sea,Route_D,476.07
+Furniture,SKU000940,946.28,97,301,284830.28,Senior,808,26,28,4,UPS,20.35,Supplier_D,Germany,10,614,48,119.17,Fail,44,Air,Route_C,297.08
+Automotive,SKU000941,862.75,536,378,326119.5,Youth,603,10,117,7,FedEx,88.06,Supplier_A,USA,18,107,47,48.63,Pass,21,Road,Route_B,238.83
+Clothing,SKU000942,54.26,874,134,7270.84,Youth,47,23,129,3,FedEx,88.01,Supplier_C,China,24,741,17,45.28,Fail,17,Air,Route_C,401.14
+Food,SKU000943,897.86,155,283,254094.38,Adult,467,25,85,14,FedEx,42.97,Supplier_A,China,12,843,55,110.68,Pass,16,Sea,Route_C,383.76
+Furniture,SKU000944,461.32,562,148,68275.36,Senior,655,23,188,11,Local Courier,94.28,Supplier_C,Germany,2,764,38,210.04,Fail,23,Air,Route_C,522.64
+Clothing,SKU000945,429.06,296,468,200800.08,Youth,751,11,23,6,Local Courier,77.84,Supplier_C,India,23,193,41,161.78,Fail,5,Road,Route_C,255.82
+Electronics,SKU000946,251.02,613,251,63006.02,Youth,594,1,143,13,UPS,10.46,Supplier_A,Germany,2,291,41,327.04,Pass,15,Rail,Route_A,512.83
+Food,SKU000947,748.73,999,434,324948.82,Youth,20,28,52,6,UPS,17.69,Supplier_A,USA,27,874,36,254.85,Fail,25,Road,Route_C,499.09
+Electronics,SKU000948,413.86,770,218,90221.48,Adult,532,16,175,8,Local Courier,62.88,Supplier_D,Brazil,16,202,43,43.2,Fail,28,Air,Route_C,369.04
+Food,SKU000949,517.61,251,335,173399.35,Adult,1,12,80,3,FedEx,48.14,Supplier_A,India,16,608,37,256.53,Fail,48,Air,Route_D,425.26
+Furniture,SKU000950,594.75,478,356,211731.0,Senior,518,17,182,13,Local Courier,57.91,Supplier_B,China,10,458,59,367.21,Fail,33,Sea,Route_C,545.81
+Furniture,SKU000951,81.55,845,357,29113.35,Youth,497,12,86,14,FedEx,86.85,Supplier_B,India,13,910,9,98.74,Pass,25,Sea,Route_C,203.12
+Clothing,SKU000952,700.5,375,290,203145.0,Youth,623,15,72,10,UPS,85.15,Supplier_A,USA,28,625,47,265.9,Fail,13,Sea,Route_B,589.99
+Food,SKU000953,94.81,708,198,18772.38,Youth,906,11,198,7,Local Courier,81.87,Supplier_C,China,15,855,22,183.52,Pass,46,Rail,Route_B,388.25
+Furniture,SKU000954,418.86,357,238,99688.68,Senior,890,20,146,11,FedEx,89.95,Supplier_D,China,17,800,53,169.3,Fail,44,Sea,Route_D,359.58
+Electronics,SKU000955,947.75,87,302,286220.5,Youth,572,14,179,14,UPS,44.58,Supplier_A,China,13,374,4,125.2,Pass,46,Road,Route_B,388.8
+Electronics,SKU000956,157.28,710,427,67158.56,Senior,425,6,180,12,Local Courier,30.86,Supplier_A,India,11,978,34,58.82,Fail,33,Road,Route_B,290.16
+Furniture,SKU000957,242.2,399,242,58612.4,Adult,166,15,125,1,UPS,18.86,Supplier_A,USA,2,657,25,478.32,Fail,41,Sea,Route_C,529.33
+Electronics,SKU000958,95.72,3,296,28333.12,Adult,745,3,140,1,UPS,7.55,Supplier_C,China,13,17,8,359.82,Fail,19,Road,Route_A,490.09
+Electronics,SKU000959,700.17,496,483,338182.11,Senior,88,5,155,1,DHL,25.49,Supplier_C,USA,10,223,44,142.71,Pass,19,Air,Route_B,264.34
+Clothing,SKU000960,134.01,449,15,2010.15,Adult,994,5,25,6,UPS,85.95,Supplier_C,India,9,762,31,483.14,Fail,28,Air,Route_D,747.69
+Furniture,SKU000961,298.74,861,42,12547.08,Youth,399,22,186,12,Local Courier,30.94,Supplier_B,Germany,13,18,47,456.08,Fail,29,Rail,Route_A,631.73
+Food,SKU000962,642.07,698,144,92458.08,Adult,226,22,156,7,Local Courier,42.73,Supplier_B,USA,23,444,41,307.52,Pass,45,Air,Route_A,430.3
+Furniture,SKU000963,628.31,315,368,231218.08,Senior,78,17,32,7,UPS,14.77,Supplier_C,Brazil,26,424,21,382.09,Fail,47,Road,Route_A,470.96
+Furniture,SKU000964,922.69,552,165,152243.85,Youth,915,1,168,3,FedEx,60.42,Supplier_B,India,27,787,43,492.8,Pass,28,Rail,Route_B,591.13
+Furniture,SKU000965,885.96,459,247,218832.12,Senior,716,22,104,13,DHL,36.47,Supplier_B,Germany,13,309,52,260.2,Pass,10,Sea,Route_C,310.81
+Automotive,SKU000966,675.5,361,214,144557.0,Adult,111,12,17,6,DHL,44.23,Supplier_B,India,14,782,26,86.93,Pass,48,Sea,Route_C,288.27
+Clothing,SKU000967,727.0,703,420,305340.0,Adult,558,9,172,13,UPS,57.53,Supplier_B,Brazil,24,413,29,354.34,Fail,25,Rail,Route_C,594.92
+Furniture,SKU000968,922.63,949,256,236193.28,Youth,758,20,49,3,DHL,70.7,Supplier_A,India,17,638,53,43.0,Pass,47,Road,Route_D,329.57
+Automotive,SKU000969,112.71,815,418,47112.78,Senior,292,12,28,6,FedEx,28.41,Supplier_B,USA,7,322,38,88.73,Pass,38,Sea,Route_C,288.95
+Furniture,SKU000970,343.54,228,320,109932.8,Senior,865,11,1,13,FedEx,77.52,Supplier_A,China,14,653,32,226.08,Pass,7,Sea,Route_C,563.47
+Automotive,SKU000971,197.88,126,80,15830.4,Youth,711,1,126,9,UPS,99.78,Supplier_A,USA,21,601,42,381.63,Fail,22,Road,Route_A,772.94
+Food,SKU000972,785.63,398,90,70706.7,Senior,773,27,197,5,FedEx,8.32,Supplier_D,Germany,27,726,34,389.23,Pass,3,Sea,Route_A,617.14
+Clothing,SKU000973,654.05,215,234,153047.7,Youth,815,8,96,2,UPS,61.97,Supplier_A,Germany,7,47,8,179.44,Fail,0,Air,Route_A,254.08
+Furniture,SKU000974,86.71,191,92,7977.32,Youth,753,26,89,10,Local Courier,24.14,Supplier_D,China,27,195,27,148.43,Fail,22,Rail,Route_B,203.61
+Furniture,SKU000975,83.65,145,127,10623.55,Youth,110,10,129,13,FedEx,41.89,Supplier_A,China,15,649,23,306.28,Fail,10,Road,Route_C,503.37
+Furniture,SKU000976,965.73,754,286,276198.78,Adult,923,26,61,10,UPS,70.63,Supplier_B,USA,3,988,33,295.99,Fail,2,Air,Route_A,427.88
+Food,SKU000977,86.74,836,318,27583.32,Senior,301,10,34,5,DHL,28.26,Supplier_A,China,29,506,25,295.7,Fail,8,Sea,Route_C,556.79
+Electronics,SKU000978,344.48,932,237,81641.76,Youth,608,1,135,6,DHL,15.49,Supplier_B,Brazil,25,17,56,324.59,Fail,6,Sea,Route_B,545.08
+Clothing,SKU000979,966.29,599,125,120786.25,Senior,360,23,64,1,FedEx,47.7,Supplier_D,Brazil,12,959,2,283.91,Pass,20,Rail,Route_B,601.62
+Food,SKU000980,807.42,29,436,352035.12,Youth,23,24,175,3,FedEx,61.33,Supplier_B,China,12,742,29,77.95,Pass,3,Air,Route_A,243.81
+Food,SKU000981,186.41,557,389,72513.49,Senior,778,12,141,8,DHL,95.88,Supplier_A,India,2,590,13,207.81,Fail,1,Rail,Route_D,435.53
+Clothing,SKU000982,310.44,682,131,40667.64,Senior,269,21,124,11,Local Courier,73.87,Supplier_A,India,24,182,38,27.53,Pass,21,Road,Route_A,195.32
+Furniture,SKU000983,358.01,548,189,67663.89,Senior,494,4,23,4,Local Courier,49.39,Supplier_C,China,25,209,15,104.2,Pass,44,Rail,Route_B,204.51
+Automotive,SKU000984,38.51,861,465,17907.15,Adult,335,16,38,6,Local Courier,32.14,Supplier_D,Germany,6,708,18,139.23,Fail,25,Air,Route_C,401.46
+Clothing,SKU000985,515.12,567,294,151445.28,Youth,951,19,185,3,Local Courier,65.45,Supplier_B,USA,23,900,10,336.8,Pass,8,Road,Route_C,496.05
+Automotive,SKU000986,610.76,673,234,142917.84,Senior,144,18,81,2,UPS,68.25,Supplier_A,Germany,25,906,37,356.08,Fail,4,Rail,Route_C,629.72
+Automotive,SKU000987,817.28,984,415,339171.2,Adult,820,24,7,9,UPS,68.93,Supplier_D,India,11,552,38,411.87,Pass,29,Sea,Route_B,761.16
+Electronics,SKU000988,754.84,607,164,123793.76,Senior,742,17,90,10,Local Courier,48.6,Supplier_C,Germany,11,355,12,485.39,Pass,35,Sea,Route_A,629.87
+Clothing,SKU000989,726.76,845,301,218754.76,Adult,579,27,110,3,DHL,26.11,Supplier_A,USA,23,850,43,90.52,Fail,37,Air,Route_D,292.84
+Electronics,SKU000990,895.43,842,111,99392.73,Youth,695,17,61,12,UPS,16.31,Supplier_A,Germany,14,699,39,58.61,Pass,18,Road,Route_B,130.31
+Furniture,SKU000991,18.69,164,425,7943.25,Adult,181,15,137,3,FedEx,71.95,Supplier_D,India,10,187,40,174.09,Fail,44,Road,Route_C,422.98
+Food,SKU000992,216.82,825,204,44231.28,Youth,530,7,138,9,Local Courier,85.87,Supplier_B,Germany,26,921,29,228.02,Fail,11,Road,Route_C,543.91
+Furniture,SKU000993,916.83,121,326,298886.58,Youth,303,19,87,11,UPS,95.23,Supplier_C,Germany,13,179,17,92.8,Fail,25,Air,Route_D,221.8
+Furniture,SKU000994,428.13,878,381,163117.53,Senior,759,26,41,1,Local Courier,83.02,Supplier_D,Germany,7,1,41,355.4,Pass,23,Sea,Route_B,649.15
+Furniture,SKU000995,692.45,662,335,231970.75,Adult,686,7,87,10,DHL,86.69,Supplier_B,Germany,16,842,1,393.35,Pass,2,Air,Route_B,561.16
+Clothing,SKU000996,707.79,494,91,64408.89,Youth,940,16,43,8,FedEx,45.66,Supplier_B,USA,12,649,37,78.66,Pass,47,Sea,Route_B,259.37
+Clothing,SKU000997,726.86,73,471,342351.06,Youth,636,20,174,5,FedEx,73.33,Supplier_A,India,7,222,17,80.73,Fail,12,Rail,Route_D,178.22
+Electronics,SKU000998,303.88,640,479,145558.52,Senior,450,6,78,7,FedEx,56.2,Supplier_A,India,6,8,26,338.27,Pass,13,Rail,Route_D,619.2
+Clothing,SKU000999,982.77,801,467,458953.59,Senior,316,4,144,2,UPS,72.43,Supplier_C,Germany,19,936,56,345.04,Pass,34,Air,Route_B,597.71
